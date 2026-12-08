@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>אדיר | אוטומציות ודשבורדים לעסקים</title>
+<meta name="claude:search" content="דף נחיתה בעברית לשירותי אוטומציה, דשבורדים ואתרים חכמים לעסקים קטנים ובינוניים. כולל שישה סרטוני הדגמה עם קריינות וכתוביות, שאלות נפוצות וכפתורי יצירת קשר בוואטסאפ ובטלפון. עיצוב בהיר וצבעוני עם אלמנטים תלת־ממדיים.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14112B;--mut:#4A4570;--mut2:#625D86;--pu:#6D4AFF;--pu2:#5B3FE6;--pk:#E0189A;--cy:#00C2E0;--bg:#F4F1FF;--line:rgba(80,60,180,.14)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Heebo,Arial,sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.blob{position:fixed;border-radius:50%;filter:blur(110px);z-index:0;pointer-events:none}
+.sec{position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;justify-self:start;font-size:14px;font-weight:800;letter-spacing:.2px;padding:7px 15px 7px 13px;border-radius:999px;margin-bottom:14px;background:color-mix(in srgb,currentColor 11%,transparent);border:1px solid color-mix(in srgb,currentColor 26%,transparent);box-shadow:0 6px 18px color-mix(in srgb,currentColor 14%,transparent)}
+.eyebrow:before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;box-shadow:0 0 0 4px color-mix(in srgb,currentColor 20%,transparent)}
+h2.t{margin:0;font-size:clamp(30px,4.2vw,46px);font-weight:900;letter-spacing:-1px;line-height:1.12}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;border-radius:16px;font-weight:900;font-size:18px;padding:17px 28px;cursor:pointer;border:0;font-family:inherit;transition:transform .15s}
+.btn:active{transform:translateY(3px)}
+.btn-pu{background:var(--pu);color:#fff;box-shadow:0 8px 0 #4B30D9,0 24px 40px rgba(109,74,255,.35)}
+.btn-wh{background:#fff;color:var(--ink);border:1px solid var(--line);font-weight:700;box-shadow:0 6px 0 #DDD6FA}
+.btn-cy{background:#00E0FF;color:#03142A;box-shadow:0 8px 0 #0096C7}
+/* NAV */
+nav{position:sticky;top:0;z-index:50;background:rgba(244,241,255,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:22px;letter-spacing:-.5px;text-decoration:none}
+.brand i{width:40px;height:40px;border-radius:12px;background:var(--pu);color:#fff;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:22px;box-shadow:0 8px 20px rgba(109,74,255,.45)}
+.brand b{color:var(--pk)}
+.links{display:flex;align-items:center;gap:26px;font-weight:600;font-size:16px;color:var(--mut)}
+.links a{text-decoration:none}
+.links .nb{padding:11px 20px;border-radius:12px;background:var(--pu);color:#fff;font-weight:800}
+@media(max-width:820px){.links a:not(.nb){display:none}}
+/* HERO */
+.hero{padding:56px 0 30px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:40px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:14px;font-weight:700;color:var(--mut);box-shadow:0 8px 20px rgba(80,60,180,.08)}
+.badge s{width:9px;height:9px;border-radius:50%;background:#22C55E;box-shadow:0 0 12px #22C55E;animation:pl 1.6s infinite}
+@keyframes pl{50%{opacity:.35}}
+h1{margin:18px 0 16px;font-size:clamp(40px,6vw,68px);line-height:1.02;font-weight:900;letter-spacing:-2px}
+.hero p.lead{margin:0 0 26px;font-size:clamp(17px,2vw,21px);line-height:1.6;color:var(--mut);max-width:560px}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:34px}
+.stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:24px}
+.stats b{display:block;font-size:28px;font-weight:900}
+@media(max-width:560px){.stats{grid-template-columns:1fr;gap:14px}}
+.stats span{display:block;max-width:170px;font-size:14px;color:var(--mut2)}
+.vis{position:relative;perspective:1600px;padding:20px 10px}
+.frame3d{position:relative;border-radius:22px;background:#14112B;padding:10px;transform:rotateY(-12deg) rotateX(5deg);transform-style:preserve-3d;box-shadow:0 60px 110px rgba(60,40,160,.38),0 0 0 1px rgba(60,40,160,.15);transition:transform .25s ease-out}
+.frame3d video{display:block;width:100%;border-radius:14px;background:#000;aspect-ratio:16/9}
+.snd{position:absolute;left:22px;bottom:22px;display:flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;border:0;background:rgba(20,17,43,.82);color:#fff;font-family:inherit;font-weight:800;font-size:15px;cursor:pointer;backdrop-filter:blur(6px)}
+.float{position:absolute;display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:16px;background:#fff;box-shadow:0 24px 50px rgba(60,40,160,.25),0 0 0 1px rgba(60,40,160,.08);font-weight:800;font-size:15px;transform:translateZ(80px);animation:fl 5s ease-in-out infinite}
+.float i{width:38px;height:38px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-style:normal;color:#fff;font-weight:900}
+.float small{display:block;font-size:12px;color:var(--mut2);font-weight:600}
+.f1{right:-14px;top:-8px}.f2{left:-18px;top:46%;animation-delay:-1.6s}.f3{right:30px;bottom:-26px;animation-delay:-3s}
+@keyframes fl{50%{transform:translateZ(80px) translateY(-12px)}}
+@media(max-width:980px){.hero .wrap{grid-template-columns:1fr}.frame3d{transform:none}.f2{display:none}.f1{right:6px}.f3{right:12px}}
+/* LOGOS */
+.logos{padding:26px 0 10px;text-align:center}
+.logos p{font-size:15px;color:var(--mut2);margin:0 0 18px;letter-spacing:.3px}
+.mq{position:relative;overflow:hidden;direction:ltr;padding:6px 0 16px}
+
+.mq div{display:flex;gap:18px;width:max-content;-webkit-animation:mq 32s linear infinite;animation:mq 32s linear infinite;will-change:transform;transform:translate3d(0,0,0)}
+.mq span{display:flex;align-items:center;gap:12px;padding:12px 22px;border-radius:16px;background:#fff;border:1px solid var(--line);font-weight:800;font-size:18px;box-shadow:0 10px 24px rgba(80,60,180,.08);direction:rtl}
+.mq img{width:34px;height:34px;object-fit:contain}
+@-webkit-keyframes mq{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}@keyframes mq{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+.mq span{flex:none}
+/* PAIN */
+.pain{padding:60px 0 30px}
+.head{text-align:center;margin-bottom:36px}
+.pg{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.pc{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px 20px;box-shadow:0 24px 50px rgba(80,60,180,.14);transform:perspective(1000px) rotateX(7deg);transition:transform .25s}
+.pc:hover{transform:perspective(1000px) rotateX(0) translateY(-6px)}
+.pc h3{margin:0 0 4px;font-size:24px;font-weight:900;color:#E11D48;line-height:1.15}
+.pc b{display:block;font-size:17px;margin-bottom:12px}
+.pc q{display:block;font-size:15px;line-height:1.6;color:var(--mut);quotes:none}
+@media(max-width:1100px){.pg{grid-template-columns:repeat(2,1fr)}.pg .pc:last-child{grid-column:span 2}}
+@media(max-width:640px){.pg{grid-template-columns:1fr}.pg .pc:last-child{grid-column:auto}}
+/* DEMOS */
+.demos{padding:50px 0 40px}
+.tabs{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-bottom:26px}
+.tab{cursor:pointer;font-family:inherit;min-height:68px;padding:10px;border-radius:16px;border:1px solid var(--line);background:#fff;color:var(--ink);font-weight:700;font-size:15px;line-height:1.25;box-shadow:0 6px 0 #DDD6FA;transition:transform .15s}
+.tab small{display:block;font-size:12px;opacity:.6;font-weight:800;margin-bottom:2px}
+.tab[aria-selected=true]{background:var(--pu);color:#fff;border-color:transparent;box-shadow:0 6px 0 #4B30D9,0 16px 30px rgba(109,74,255,.35)}
+@media(max-width:1000px){.tabs{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){.tabs{grid-template-columns:repeat(2,1fr)}}
+.panel{display:grid;grid-template-columns:1.25fr 1fr;gap:34px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:30px;padding:26px;box-shadow:0 40px 90px rgba(80,60,180,.16)}
+.pv{position:relative;border-radius:18px;overflow:hidden;background:#14112B;box-shadow:0 20px 50px rgba(20,17,43,.3)}
+.pv video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+.pt .n{font-size:15px;font-weight:800;color:var(--pu2)}
+.pt h3{margin:6px 0 16px;font-size:clamp(24px,3vw,32px);font-weight:900;line-height:1.2;letter-spacing:-.5px}
+.pt .row{padding:14px 16px;border-radius:14px;margin-bottom:10px;font-size:16px;line-height:1.6;color:var(--mut)}
+.pt .row small{display:block;font-size:13px;font-weight:800;margin-bottom:2px}
+.r1{background:#FFF1F2}.r1 small{color:#BE123C}
+.r2{background:#F1EEFF}.r2 small{color:var(--pu2)}
+.r3{background:#FFF7E6;border:1px solid rgba(255,176,32,.35)}.r3 small{color:#A86200}.r3 span{font-size:19px;font-weight:800;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.chips span{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:#F7F6FC;border:1px solid var(--line);font-size:14px;font-weight:700}
+.chips img{width:20px;height:20px;object-fit:contain}
+@media(max-width:900px){.panel{grid-template-columns:1fr;padding:16px}}
+/* PROOF */
+.proof{padding:50px 0}
+.pr{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.pr h2{margin:8px 0 14px;font-size:clamp(26px,3.4vw,36px);font-weight:900;line-height:1.2;letter-spacing:-.5px}
+.pr p{margin:0;font-size:18px;line-height:1.65;color:var(--mut)}
+.pst{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.pst div{background:#F1EEFF;border:1px solid rgba(109,74,255,.2);border-radius:20px;padding:24px 8px;text-align:center;transform:perspective(900px) rotateX(10deg);box-shadow:0 26px 50px rgba(80,60,180,.16)}
+.pst b{display:block;font-size:30px;font-weight:900;color:var(--pu2)}
+.pst span{font-size:14px;color:var(--mut2)}
+@media(max-width:900px){.pr{grid-template-columns:1fr}}
+/* WEB */
+.web .box{border-radius:34px;background:linear-gradient(135deg,#2B1B7A,#14112B);color:#fff;padding:54px 48px;display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center;box-shadow:0 40px 90px rgba(43,27,122,.4)}
+.web h2{margin:8px 0 14px;font-size:clamp(26px,3.4vw,38px);font-weight:900;line-height:1.2}
+.web p{margin:0;font-size:18px;line-height:1.65;color:#D6D2F0}
+.web ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.web li{display:flex;gap:14px;align-items:center;padding:14px 18px;border-radius:16px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font-size:17px;font-weight:700}
+.web li i{width:30px;height:30px;border-radius:9px;background:var(--cy);color:#03142A;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:900;flex:none}
+@media(max-width:900px){.web .box{grid-template-columns:1fr;padding:34px 24px}}
+/* ABOUT */
+.about{padding:70px 0 30px}
+.ab{display:flex;flex-wrap:wrap;gap:44px;align-items:center}
+.pic{flex:none;width:240px;height:280px;border-radius:26px;background:linear-gradient(145deg,#EDE9FF,#FCE7F3);display:flex;align-items:center;justify-content:center;font-size:110px;font-weight:900;color:var(--pu);transform:perspective(900px) rotateY(8deg);box-shadow:0 24px 50px rgba(80,60,180,.2);overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:cover}
+.ab .tx{flex:1 1 420px;min-width:0}
+.ab h2{margin:6px 0 14px;font-size:38px;font-weight:900}
+.ab p{margin:0 0 12px;font-size:18px;line-height:1.7;color:var(--mut)}
+/* PROCESS */
+.proc{padding:40px 0 50px}
+.sg{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.st{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 24px 50px rgba(80,60,180,.14)}
+.st:nth-child(1){transform:perspective(1000px) rotateY(-8deg)}.st:nth-child(2){transform:perspective(1000px) rotateY(-3deg)}.st:nth-child(3){transform:perspective(1000px) rotateY(3deg)}.st:nth-child(4){transform:perspective(1000px) rotateY(8deg)}
+.st b{display:block;font-size:54px;font-weight:900;color:#8B78FF;line-height:1}
+.st h3{margin:12px 0 8px;font-size:21px;font-weight:800}
+.st p{margin:0;font-size:16px;line-height:1.6;color:var(--mut)}
+@media(max-width:1000px){.sg{grid-template-columns:repeat(2,1fr)}.st{transform:none!important}}
+@media(max-width:560px){.sg{grid-template-columns:1fr}}
+/* FAQ */
+.faq{max-width:900px;margin:0 auto;padding:30px 28px 50px}
+.faq h2{text-align:center;margin:0 0 26px;font-size:clamp(28px,4vw,42px);font-weight:900;letter-spacing:-1px}
+details{background:#fff;border:1px solid var(--line);border-radius:18px;margin-bottom:12px;overflow:hidden}
+details[open]{border-color:rgba(109,74,255,.5)}
+summary{list-style:none;cursor:pointer;min-height:60px;padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:18px;font-weight:700}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:26px;color:var(--pu2)}
+details[open] summary:after{content:"−"}
+details div{padding:0 22px 20px;font-size:16px;line-height:1.7;color:var(--mut)}
+/* CTA */
+.cta{padding:30px 0 70px}
+.cb{border-radius:34px;background:#7C5CFF;color:#fff;padding:56px 48px;display:flex;flex-wrap:wrap;gap:30px;align-items:center;justify-content:space-between;box-shadow:0 16px 0 #4B30D9,0 50px 100px rgba(124,92,255,.45);position:relative;overflow:hidden}
+.cb:before{content:"";position:absolute;width:300px;height:300px;border-radius:50%;border:40px solid rgba(255,255,255,.18);left:-90px;top:-90px}
+.cb .l{position:relative;flex:1 1 460px;min-width:0}
+.tag{display:inline-block;padding:6px 14px;border-radius:999px;background:#FFB020;color:#2A1600;font-size:14px;font-weight:800;margin-bottom:14px}
+.cb h2{margin:0 0 12px;font-size:clamp(28px,4vw,42px);font-weight:900;line-height:1.12;letter-spacing:-1px}
+.cb p{margin:0;font-size:19px;line-height:1.6}
+.cb .r{position:relative;display:flex;flex-direction:column;gap:14px;min-width:280px}
+.ph{font-size:30px;font-weight:900;letter-spacing:1px;direction:ltr;text-align:center;color:#fff;text-decoration:none}
+.note{text-align:center;font-size:13px;color:#6F6A90;margin-top:36px}
+.fab{position:fixed;left:20px;bottom:20px;z-index:60;width:62px;height:62px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 30px rgba(37,211,102,.5);text-decoration:none}
+.fab img{width:38px;height:38px}
+
+.hero .wrap{grid-template-areas:"ht vis" "hb vis";grid-template-rows:auto 1fr}
+.ht{grid-area:ht;align-self:end}.hb{grid-area:hb}.vis{grid-area:vis}
+@media(max-width:980px){.hero .wrap{grid-template-areas:"ht" "vis" "hb";grid-template-rows:auto;gap:22px}}
+@media(max-width:640px){
+ .wrap{padding:0 18px}
+ nav .wrap{height:62px}.brand{font-size:19px}.brand i{width:36px;height:36px;font-size:19px}.links .nb{padding:9px 16px;font-size:15px}
+ .hero{padding:26px 0 10px}
+ h1{font-size:40px;margin:14px 0 18px;letter-spacing:-1.2px}
+ .hero p.lead{font-size:16.5px;line-height:1.55;margin:0}
+ .vis{padding:14px 0 4px}
+ .frame3d{padding:6px;border-radius:16px;box-shadow:0 30px 60px rgba(60,40,160,.3)}
+ .frame3d video{border-radius:11px}
+ .float{padding:7px 10px;gap:8px;font-size:12px;border-radius:12px;animation:none;transform:none}
+ .float i{width:26px;height:26px;border-radius:8px;font-size:13px}
+ .float small{font-size:10.5px}
+ .f1{top:-14px;right:-6px}.f3{display:none}
+ .snd{left:12px;bottom:12px;padding:7px 12px;font-size:13px}
+ .ctas{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:22px}
+ .ctas .btn{font-size:15px;padding:15px 8px;border-radius:14px}
+ .stats{grid-template-columns:repeat(3,1fr)!important;gap:0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 4px;box-shadow:0 14px 30px rgba(80,60,180,.1)}
+ .stats>div{text-align:center;padding:0 6px}
+ .stats>div+div{border-right:1px solid var(--line)}
+ .stats b{font-size:22px}
+ .stats span{font-size:12px;line-height:1.35;max-width:none;margin-top:2px}
+ .logos{padding:18px 0 0}
+ .mq div{animation-duration:22s;gap:12px}
+ .mq span{font-size:15px;padding:9px 16px}.mq img{width:26px;height:26px}
+ .pain{padding:44px 0 20px}.head{margin-bottom:24px}
+ .pc{transform:none;padding:20px 18px}
+ .demos{padding:36px 0 30px}
+ .tab{min-height:58px;font-size:14px}
+ .web .box,.cb{border-radius:26px}
+ .cb{padding:34px 22px}
+ .cb .r{min-width:0;width:100%}
+ .pic{width:180px;height:210px;font-size:84px;transform:none}
+ .ab{gap:24px}.ab h2{font-size:32px}
+ .fab{width:54px;height:54px;left:14px;bottom:14px}
+}
+.fab svg{width:30px;height:30px}
+.fab{opacity:0;transform:scale(.6);pointer-events:none;transition:opacity .25s,transform .25s}.fab.on{opacity:1;transform:none;pointer-events:auto}
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.rot{max-width:520px}
+.rl{font-size:18px;font-weight:700;color:var(--mut2);margin-bottom:10px}
+.rw{position:relative;height:74px;overflow:hidden;border-radius:20px;background:#fff;border:1px solid var(--line);box-shadow:0 18px 40px rgba(80,60,180,.14)}
+.ri{position:absolute;inset:0;display:flex;align-items:center;gap:14px;padding:0 18px;font-size:21px;font-weight:800;opacity:0;transform:translateY(100%);transition:opacity .45s,transform .45s}
+.ri.on{opacity:1;transform:none}
+.ri.out{opacity:0;transform:translateY(-100%)}
+.ri i{flex:none;width:44px;height:44px;border-radius:13px;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:22px}
+.ri b{background:linear-gradient(90deg,var(--pu),var(--pk));-webkit-background-clip:text;background-clip:text;color:transparent}
+.rd{display:flex;gap:6px;margin-top:12px}
+.rd s{width:8px;height:8px;border-radius:99px;background:rgba(109,74,255,.22);transition:width .3s,background .3s}
+.rd s.on{width:26px;background:var(--pu)}
+@media(max-width:640px){.rl{font-size:16px;margin-bottom:8px}.rw{height:62px;border-radius:16px}.ri{font-size:17px;padding:0 14px;gap:12px}.ri i{width:38px;height:38px;font-size:19px;border-radius:11px}}
+
+.lead2{margin:0 0 20px;font-size:19px;line-height:1.6;color:var(--mut);max-width:540px}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:560px}
+.ft{display:flex;align-items:center;gap:11px;padding:12px;border-radius:16px;background:rgba(255,255,255,.75);border:1px solid rgba(255,255,255,.9);box-shadow:0 10px 26px rgba(80,60,180,.1);backdrop-filter:blur(8px)}
+.ft i{flex:none;width:38px;height:38px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--c);background:color-mix(in srgb,var(--c) 13%,#fff)}
+.ft i svg{width:20px;height:20px}
+.ft span{font-size:13px;color:var(--mut2);line-height:1.3}
+.ft b{display:block;font-size:16px;color:var(--ink);font-weight:800}
+@media(max-width:640px){
+ .lead2{font-size:16px;margin-bottom:16px}
+ .feat{gap:8px}
+ .ft{flex-direction:column;align-items:center;text-align:center;gap:7px;padding:12px 6px}
+ .ft b{font-size:15px}.ft span{font-size:12px}
+ /* pain -> swipe carousel */
+ .pg{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -18px;padding:4px 18px 18px;scrollbar-width:none}
+ .pg::-webkit-scrollbar{display:none}
+ .pc{flex:0 0 78%;scroll-snap-align:center;transform:none!important;box-shadow:0 14px 30px rgba(80,60,180,.12)}
+ .pc h3{font-size:22px}
+ .swipe{display:flex!important}
+ /* demo rows compact */
+ .pt h3{font-size:22px;margin:4px 0 12px}
+ .pt .row{font-size:14.5px;line-height:1.55;padding:11px 13px;margin-bottom:8px}
+ .r3 span{font-size:16px!important}
+ /* proof */
+ .pr{gap:22px}.pr p{font-size:16px}
+ .pst{gap:8px}.pst div{transform:none;padding:16px 4px;border-radius:16px}.pst b{font-size:22px}.pst span{font-size:12px}
+ /* web */
+ .web p{font-size:16px}.web li{font-size:15px;padding:12px 14px}
+ /* about: avatar row */
+ .ab{display:grid;grid-template-columns:92px 1fr;gap:16px;align-items:center}
+ .pic{width:92px;height:92px;border-radius:24px;font-size:46px;grid-row:1/3}
+ .ab .tx{display:contents}
+ .ab{row-gap:6px}.ab .tx .eyebrow{grid-column:2;grid-row:1;align-self:end;margin:0}
+ .ab .tx h2{grid-column:2;grid-row:2;align-self:start;margin:0;font-size:30px}
+ .ab .tx p:first-of-type{margin-top:12px}
+ .ab .tx p{grid-column:1/-1;font-size:16px;margin:0}
+ /* process -> timeline */
+ .sg{gap:0;position:relative}
+ .st{display:grid;grid-template-columns:48px 1fr;column-gap:14px;background:none;border:0;box-shadow:none;padding:0 0 22px;position:relative}
+ .st:before{content:"";position:absolute;right:23px;top:48px;bottom:0;width:2px;background:linear-gradient(var(--pu),rgba(109,74,255,.15))}
+ .st:last-child:before{display:none}
+ .st b{grid-row:1/3;width:48px;height:48px;border-radius:15px;background:var(--pu);color:#fff;font-size:18px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 22px rgba(109,74,255,.35)}
+ .st h3{margin:2px 0 4px;font-size:18px}.st p{font-size:15px}
+ summary{font-size:16px;padding:16px 18px;min-height:54px}
+ .cb h2{font-size:27px}.cb p{font-size:16px}
+}
+.swipe{display:none;align-items:center;justify-content:center;gap:6px;font-size:13px;color:var(--mut2);font-weight:700;margin-top:-4px}
+@media (prefers-reduced-motion:reduce){.mq{overflow-x:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="blob" style="width:760px;height:760px;background:rgba(109,74,255,.28);left:-240px;top:-260px"></div>
+<div class="blob" style="width:700px;height:700px;background:rgba(0,194,224,.22);right:-220px;bottom:-240px"></div>
+<div class="blob" style="width:520px;height:520px;background:rgba(224,24,154,.14);right:380px;top:-200px"></div>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top"><i>א</i><span>אדיר<b>.</b>אוטומציות</span></a>
+    <div class="links">
+      <a href="#demos">דוגמאות חיות</a><a href="#proof">פרויקטים שבניתי</a><a href="#faq">שאלות נפוצות</a>
+      <a class="nb" href="#contact">בואו נדבר</a>
+    </div>
+  </div>
+</nav>
+
+<header class="sec hero" id="top">
+  <div class="wrap">
+    <div class="ht">
+      <span class="badge"><s></s>מחיר היכרות לשני העסקים הראשונים</span>
+      <h1>העסק שלכם עובד.<br><span style="color:var(--pu2)">גם כש</span><span style="color:var(--pk)">אתם לא.</span></h1>
+      <p class="sr">לידים שמקבלים מענה תוך שניות, אתרים שהופכים גולשים ללקוחות, ודוחות שמגיעים אליכם לבד.</p>
+      <p class="lead2">אתרים ומערכות אוטומציה שעושים את העבודה הסיזיפית, כדי שאתם תתפנו למה שמכניס כסף.</p>
+      <div class="feat">
+        <div class="ft"><i style="--c:#16A34A"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg></i><span><b>לידים</b>מענה תוך שניות</span></div>
+        <div class="ft"><i style="--c:#6D4AFF"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></i><span><b>אתרים</b>שמביאים לקוחות</span></div>
+        <div class="ft"><i style="--c:#E0189A"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></i><span><b>דוחות</b>שמגיעים לבד</span></div>
+      </div>
+    </div>
+    <div class="hb">
+      <div class="ctas">
+        <a class="btn btn-pu" href="#contact">לשיחת היכרות חינם</a>
+        <a class="btn btn-wh" href="#demos">איך זה נראה בפועל?</a>
+      </div>
+      <div class="stats">
+        <div><b>50</b><span>משתמשים יומיים במערכת שבניתי</span></div>
+        <div><b>60 שנ׳</b><span>לדשבורד חדש, במקום ימים של עבודה</span></div>
+        <div><b>24/7</b><span>מענה אוטומטי ללקוחות שלכם</span></div>
+      </div>
+    </div>
+    <div class="vis" id="vis">
+      <div class="frame3d" id="f3d">
+        <video id="heroV" src="v/v1.mp4" poster="v/p1.jpg" muted autoplay loop playsinline preload="auto"></video>
+        <button class="snd" id="snd" type="button">🔊 הפעלה עם קול</button>
+        <div class="float f1"><i style="background:#16A34A">✓</i><div>ליד חדש נקלט<small>נענה תוך שניות</small></div></div>
+        <div class="float f2"><i style="background:#6D4AFF">₪</i><div>הכנסות החודש<small>▲ 18%</small></div></div>
+        <div class="float f3"><i style="background:#E0189A">★</i><div>הדוח נשלח<small>יום א׳ · 07:00</small></div></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="sec logos">
+  <p>מתחבר לכלים שאתם כבר עובדים איתם</p>
+  <div class="mq"><div id="mq"></div></div>
+</section>
+
+<section class="sec pain">
+  <div class="wrap">
+    <div class="head"><div class="eyebrow" style="color:#FF5C8A">נשמע מוכר?</div><h2 class="t">הזמן שלכם נשרף על דברים<br>שמחשב יכול לעשות לבד</h2></div>
+    <div class="pg">
+      <div class="pc"><h3>בזבוז זמן</h3><b>כל שבוע מחדש</b><q>"אני מעתיק נתונים בין אקסלים ומרכיב דוחות ידנית"</q></div>
+      <div class="pc"><h3>לידים מתקררים</h3><b>עד שחוזרים ללקוח</b><q>"פניות נכנסות בערב ואני חוזר אליהן רק אחרי יום־יומיים"</q></div>
+      <div class="pc"><h3>תקליט שבור</h3><b>אותן שאלות כל יום</b><q>"אני עונה שוב ושוב על מחיר, שעות פעילות וזמינות"</q></div>
+      <div class="pc"><h3>חוסר שליטה</h3><b>בלי תמונת מצב</b><q>"אין לי מושג בזמן אמת אם החודש הזה באמת רווחי"</q></div>
+      <div class="pc"><h3>אתר מיושן</h3><b>שלא מביא פניות</b><q>"האתר שלי נראה כמו כרטיס ביקור ולא מביא לקוחות"</q></div>
+    </div>
+    <div class="swipe">החליקו לעוד ←</div>
+  </div>
+</section>
+
+<section class="sec demos" id="demos">
+  <div class="wrap">
+    <div class="head"><div class="eyebrow" style="color:var(--pu2)">דוגמאות חיות</div><h2 class="t">תראו את זה עובד</h2><p style="margin:12px 0 0;font-size:18px;color:var(--mut)">בחרו דוגמה וצפו בסרטון קצר, עם קריינות וכתוביות.</p></div>
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <div class="panel">
+      <div class="pv"><video id="dv" controls playsinline preload="metadata" poster="v/p1.jpg"></video></div>
+      <div class="pt">
+        <div class="n" id="dn"></div><h3 id="dt"></h3>
+        <div class="row r1"><small>הבעיה</small><span id="dp"></span></div>
+        <div class="row r2"><small>מה אני בונה</small><span id="df"></span></div>
+        <div class="row r3"><small>התוצאה</small><span id="dr"></span></div>
+        <div class="chips" id="dc"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec proof" id="proof">
+  <div class="wrap pr">
+    <div>
+      <div class="eyebrow" style="color:var(--pu2)">לא תיאוריה. כבר עשיתי את זה בגדול.</div>
+      <h2>בניתי מערכת דשבורדים מבוססת AI שכל החברה עובדת איתה, מהנציגים ועד המנכ״ל</h2>
+      <p>כותבים במילים פשוטות מה רוצים לראות, ותוך פחות מדקה מקבלים דשבורד מלא. בלי מתכנתים, בלי לחכות ימים. את אותה חשיבה אני מביא לעסק שלכם, בגודל שמתאים לכם.</p>
+    </div>
+    <div class="pst">
+      <div><b style="color:#E11D48">2–3 ימים</b><span>לדשבורד, לפני המערכת</span></div>
+      <div><b>60 שנ׳</b><span>לדשבורד חדש היום</span></div>
+      <div><b>50</b><span>משתמשים כל יום</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec web">
+  <div class="wrap">
+    <div class="box">
+      <div>
+        <div class="eyebrow" style="color:#00E0FF">צריכים גם אתר?</div>
+        <h2>אתר שלא רק נראה טוב, אלא עובד בשבילכם</h2>
+        <p>רוב בוני האתרים בונים לכם עיצוב יפה ומשאירים אתכם לבד. אני בונה אתרים ודפי נחיתה שמתחברים אוטומטית לוואטסאפ, ליומן ולמערכת ניהול הלקוחות שלכם, כך שכל גולש שמשאיר פרטים הופך לליד שמטופל מיד.</p>
+      </div>
+      <ol>
+        <li><i>1</i>אתר מהיר ומעוצב שמותאם לנייד</li>
+        <li><i>2</i>כל פנייה נשלחת אליכם לוואטסאפ</li>
+        <li><i>3</i>הלקוח מקבל מענה, והליד נשמר בטבלה</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sec about">
+  <div class="wrap ab">
+    <div class="pic" data-picture-slot id="aboutPic">א</div>
+    <div class="tx">
+      <div class="eyebrow" style="color:var(--pk)">נעים מאוד</div>
+      <h2>אני אדיר</h2>
+      <p>דאטה אנליסט ומפתח מערכות נתונים, בוגר B.A. במערכות מידע. ביום־יום אני בונה מערכות דוחות ואוטומציה שחברה שלמה עובדת איתן.</p>
+      <p>את אותו ידע אני מביא עכשיו לעסקים קטנים ובינוניים: בלי ז׳רגון, בלי סיבוכים, עם מערכות שפשוט עובדות. אתם נותנים לי גישה לעסק שלכם, אז חשוב לי שתכירו את מי שבונה לכם.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec proc">
+  <div class="wrap">
+    <div class="head"><div class="eyebrow" style="color:#FF4FD8">פשוט מההתחלה</div><h2 class="t">מרעיון למערכת שעובדת, ב־4 צעדים</h2></div>
+    <div class="sg">
+      <div class="st"><b>01</b><h3>שיחת היכרות ואפיון</h3><p>מבינים איפה נשרף לכם הזמן ומה העסק צריך: אתר חדש, אוטומציה או שילוב של שניהם.</p></div>
+      <div class="st"><b>02</b><h3>הצעה ותוכנית עבודה</h3><p>הצעת מחיר ברורה בכתב, בלי אותיות קטנות, עם לוח זמנים מסודר.</p></div>
+      <div class="st"><b>03</b><h3>בנייה, חיבור ובדיקות</h3><p>אני מקים את האתר או המערכת, מחבר את הכלים שלכם ומוודא שהכל רץ חלק.</p></div>
+      <div class="st"><b>04</b><h3>עלייה לאוויר וליווי</h3><p>אתם מתחילים לחסוך זמן ולקבל פניות, ואני נשאר זמין לכל שאלה או שדרוג.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec faq" id="faq">
+  <h2>שאלות שכולם שואלים</h2>
+  <details open><summary>אני צריך להבין בטכנולוגיה?</summary><div>ממש לא. אתם מספרים לי מה גוזל לכם זמן, ואני בונה הכל ומדריך אתכם בשפה פשוטה עד שזה מרגיש טבעי.</div></details>
+  <details><summary>אתה בונה גם אתרים?</summary><div>כן. אתרים ודפי נחיתה שמחוברים לוואטסאפ, ליומן ולמערכת ניהול הלקוחות שלכם, כך שכל פנייה מטופלת מיד.</div></details>
+  <details><summary>כמה זה עולה?</summary><div>תלוי בהיקף. אחרי שיחת ההיכרות תקבלו הצעה מסודרת בכתב, עם מחיר סופי. לשני העסקים הראשונים יש מחיר היכרות.</div></details>
+  <details><summary>כמה זמן לוקח עד שזה עובד?</summary><div>תלוי במה שבונים. בהצעה תקבלו לוח זמנים ברור, ולאורך הדרך תראו התקדמות.</div></details>
+  <details><summary>צריך להחליף את התוכנות שיש לי?</summary><div>לרוב לא. אני בונה על הכלים שכבר יש לכם, כמו אקסל, וואטסאפ, גוגל או מערכת הקופה, ומחבר ביניהם.</div></details>
+  <details><summary>מה קורה עם המידע של הלקוחות שלי?</summary><div>המידע נשאר בחשבונות שלכם. אני בונה עם הרשאות מסודרות ובלי לשמור מידע רגיש שלא צריך.</div></details>
+</section>
+
+<section class="sec cta" id="contact">
+  <div class="wrap">
+    <div class="cb">
+      <div class="l">
+        <span class="tag">2 מקומות במחיר היכרות</span>
+        <h2>מה הדבר שהכי גוזל לכם זמן?<br>בואו נהפוך אותו לאוטומטי.</h2>
+        <p>שיחת היכרות של 15 דקות, בלי התחייבות. אדיר · 050-765-2877</p>
+      </div>
+      <div class="r">
+        <a class="btn btn-cy" id="waBtn" href="https://wa.me/972507652877" target="_blank" rel="noopener">שלחו לי הודעה בוואטסאפ</a>
+        <a class="ph" href="tel:+972507652877">050-765-2877</a>
+      </div>
+    </div>
+    <div class="note">כל השמות והמספרים בדוגמאות הם להמחשה בלבד</div>
+  </div>
+</section>
+
+<a class="fab" id="fab" href="https://wa.me/972507652877" target="_blank" rel="noopener" aria-label="וואטסאפ"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+
+<script>
+const LOGOS=[['excel','Excel'],['sheets','Google Sheets'],['whatsapp','WhatsApp'],['facebook','Facebook'],['instagram','Instagram'],['gmail','Gmail'],['calendar','Google Calendar']];
+const L={'Excel':'excel','Google Sheets':'sheets','WhatsApp':'whatsapp','Facebook':'facebook','Gmail':'gmail','Google Calendar':'calendar','Instagram':'instagram'};
+const lg=LOGOS.map(([f,n])=>`<span><img src="logos/${f}.png" alt="">${n}</span>`).join('');
+document.getElementById('mq').innerHTML=lg+lg;
+const msg=encodeURIComponent('היי אדיר, ראיתי את הדף שלך ואשמח לשיחת היכרות');
+['waBtn','fab'].forEach(i=>{document.getElementById(i).href='https://wa.me/972507652877?text='+msg});
+const D=[
+ {n:'01',l:'כל העסק במסך אחד',t:'מהאקסל המבולגן לדשבורד שמדבר אליכם',p:'הנתונים מפוזרים בין אקסלים, קופה ומערכת חשבונות. כדי לדעת אם החודש רווחי צריך לשבת שעות.',f:'אני מחבר את כל המקורות לדשבורד אחד שמתעדכן לבד: הכנסות, הוצאות, רווח, לקוחות מובילים ומגמות.',r:'שעה של עבודה כל בוקר הופכת למבט של 10 שניות בטלפון.',tools:['Excel','Google Sheets','מערכת הקופה']},
+ {n:'02',l:'מענה מיידי לכל ליד',t:'כל פנייה מקבלת מענה תוך שניות',p:'פניות נכנסות מהאתר, מפייסבוק ומאינסטגרם, בערב ובסופ״ש. עד שחוזרים אליהן, הלקוח כבר סגר עם מתחרה.',f:'כל ליד מקבל הודעת וואטסאפ אישית מיד, אתם מקבלים התראה, הכל נשמר בטבלה, ואם שכחתם לחזור, המערכת מזכירה.',r:'הלקוח מרגיש שחיכו לו, גם כשאתם באמצע עבודה.',tools:['WhatsApp','Facebook','Instagram','Google Sheets']},
+ {n:'03',l:'דוחות אוטומטיים למייל',t:'דוח שבועי שמחכה לכם ביום ראשון בבוקר',p:'כל שבוע מישהו יושב שעתיים להרכיב דוח, מעתיק מספרים ובודק שאין טעויות.',f:'המערכת אוספת את הנתונים, מחשבת ושולחת סיכום ברור לוואטסאפ ולמייל, בדיוק עם המספרים שחשובים לכם.',r:'השעות האלה חוזרות אליכם. כל שבוע.',tools:['WhatsApp','Gmail','Excel']},
+ {n:'04',l:'נציג AI שעונה ללקוחות',t:'נציג שירות שלא ישן אף פעם',p:'אותן שאלות חוזרות כל יום: כמה זה עולה, מתי אתם פתוחים, יש מקום מחר?',f:'עוזר AI שלומד את העסק שלכם, עונה ללקוחות בשפה טבעית 24/7, קובע תורים ומעביר אליכם רק את מה שבאמת צריך אתכם.',r:'פחות טלפונים, יותר תורים, ולקוחות שמקבלים תשובה מיד.',tools:['WhatsApp','AI','Google Calendar']},
+ {n:'05',l:'תיאום פגישות בלי כאב ראש',t:'יומן שמנהל את עצמו',p:'לקוחות שוכחים, מבטלים ברגע האחרון, והשעה הזאת פשוט הולכת לפח.',f:'תזכורות אוטומטיות בוואטסאפ עם אישור בלחיצה, ואם מישהו מבטל, התור מוצע מיד לרשימת ההמתנה.',r:'פחות חורים ביומן, יותר הכנסה מאותן שעות עבודה.',tools:['WhatsApp','Google Calendar','Google Sheets']},
+ {n:'06',l:'מערכת בהתאמה אישית',t:'כלי שנבנה בדיוק לאיך שאתם עובדים',p:'יש לכם תהליך ייחודי, ואף תוכנה מוכנה לא באמת מתאימה. אז ממשיכים לעשות הכל ידנית.',f:'אני בונה כלי קטן וחכם בדיוק לצורך שלכם: מחשבון הצעות מחיר, טופס חכם, מחשבון עלויות ועוד.',r:'הצעת מחיר מקצועית ללקוח תוך דקה, במקום חצי שעה.',tools:['WhatsApp','PDF','Excel']}
+];
+const tabs=document.getElementById('tabs'),dv=document.getElementById('dv');
+tabs.innerHTML=D.map((d,i)=>`<button class="tab" role="tab" data-i="${i}" aria-selected="false"><small>${d.n}</small>${d.l}</button>`).join('');
+function pick(i,play){
+  const d=D[i];
+  [...tabs.children].forEach((b,k)=>b.setAttribute('aria-selected',k===i));
+  dv.pause();dv.src='v/v'+(i+1)+'.mp4';dv.poster='v/p'+(i+1)+'.jpg';dv.load();
+  document.getElementById('dn').textContent=d.n+' · '+d.l;
+  document.getElementById('dt').textContent=d.t;
+  document.getElementById('dp').textContent=d.p;
+  document.getElementById('df').textContent=d.f;
+  document.getElementById('dr').textContent=d.r;
+  document.getElementById('dc').innerHTML=d.tools.map(n=>L[n]?`<span><img src="logos/${L[n]}.png" alt="">${n}</span>`:`<span>${n}</span>`).join('');
+  if(play){const p=dv.play();if(p&&p.catch)p.catch(()=>{})}
+}
+tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(b)pick(+b.dataset.i,true)});
+pick(0,false);
+// hero sound toggle
+const hv=document.getElementById('heroV'),snd=document.getElementById('snd');
+snd.addEventListener('click',()=>{
+  if(hv.muted){hv.muted=false;hv.currentTime=0;const p=hv.play();if(p&&p.catch)p.catch(()=>{});snd.textContent='🔇 השתקה'}
+  else{hv.muted=true;snd.textContent='🔊 הפעלה עם קול'}
+});
+dv.addEventListener('play',()=>{if(!hv.muted){hv.muted=true;snd.textContent='🔊 הפעלה עם קול'}hv.pause()});
+dv.addEventListener('pause',()=>{if(hv.paused)hv.play().catch(()=>{})});
+const fab=document.getElementById('fab'),hb=document.querySelector('.hb');const tf=()=>fab.classList.toggle('on',hb.getBoundingClientRect().bottom<0);addEventListener('scroll',tf,{passive:true});tf();
+
+// hero 3D tilt
+const vis=document.getElementById('vis'),f3=document.getElementById('f3d');
+if(matchMedia('(min-width:981px) and (hover:hover)').matches){
+  vis.addEventListener('mousemove',e=>{const r=vis.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;f3.style.transform=`rotateY(${-12+x*-10}deg) rotateX(${5-y*8}deg)`});
+  vis.addEventListener('mouseleave',()=>{f3.style.transform=''});
+}
+</script>
+</body>
+</html>
