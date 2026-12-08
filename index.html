@@ -112,7 +112,7 @@ h1{margin:18px 0 16px;font-size:clamp(40px,6vw,68px);line-height:1.02;font-weigh
 .pst span{font-size:14px;color:var(--mut2)}
 @media(max-width:900px){.pr{grid-template-columns:1fr}}
 /* WEB */
-.web .box{border-radius:34px;background:linear-gradient(135deg,#2B1B7A,#14112B);color:#fff;padding:54px 48px;display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center;box-shadow:0 40px 90px rgba(43,27,122,.4)}
+.web .box{border-radius:34px;background:linear-gradient(135deg,#2B1B7A,#14112B);color:#fff;padding:54px 48px;display:grid;grid-template-columns:1fr 1.15fr;gap:36px;align-items:center;box-shadow:0 40px 90px rgba(43,27,122,.4)}
 .web h2{margin:8px 0 14px;font-size:clamp(26px,3.4vw,38px);font-weight:900;line-height:1.2}
 .web p{margin:0;font-size:18px;line-height:1.65;color:#D6D2F0}
 .web ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
@@ -262,6 +262,25 @@ details div{padding:0 22px 20px;font-size:16px;line-height:1.7;color:var(--mut)}
  .cb h2{font-size:27px}.cb p{font-size:16px}
 }
 .swipe{display:none;align-items:center;justify-content:center;gap:6px;font-size:13px;color:var(--mut2);font-weight:700;margin-top:-4px}
+
+.chk{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chk li{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);font-size:15px;font-weight:700}
+.chk li:before{content:"✓";width:20px;height:20px;border-radius:50%;background:var(--cy);color:#03142A;font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center}
+.case{display:flex;flex-direction:column;gap:18px}
+.dev{position:relative;padding:0 0 28px 40px}
+.bw{border-radius:14px;overflow:hidden;background:#0b0b0b;box-shadow:0 30px 70px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.12);transform:perspective(1400px) rotateY(-8deg) rotateX(3deg);transform-origin:right center}
+.bb{direction:ltr;display:flex;align-items:center;gap:6px;padding:9px 12px;background:#1d1a2e}
+.bb s{width:9px;height:9px;border-radius:50%;background:#ff5f57}.bb s:nth-child(2){background:#febc2e}.bb s:nth-child(3){background:#28c840}
+.bb span{margin-left:10px;flex:1;font-size:11px;color:#a9a3c9;background:rgba(255,255,255,.07);border-radius:6px;padding:4px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bw img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.ph{position:absolute;left:0;bottom:0;width:27%;border-radius:22px;padding:5px;background:#0b0b0b;box-shadow:0 26px 50px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.18)}
+.ph img{display:block;width:100%;aspect-ratio:9/19;object-fit:cover;object-position:top;border-radius:17px}
+.cmeta{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 16px;border-radius:18px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)}
+.cmeta small{display:block;font-size:12px;color:#00E0FF;font-weight:800}
+.cmeta b{display:block;font-size:19px}
+.cmeta span{font-size:13px;color:#C9C3EA}
+.clink{flex:none;text-decoration:none;padding:11px 18px;border-radius:12px;background:#00E0FF;color:#03142A;font-weight:900;font-size:15px;box-shadow:0 5px 0 #0096C7}
+@media(max-width:640px){.dev{padding:0 0 22px 26px}.ph{width:30%;border-radius:16px;padding:4px}.ph img{border-radius:12px}.chk li{font-size:14px}.cmeta b{font-size:17px}.clink{padding:10px 14px;font-size:14px}}
 @media (prefers-reduced-motion:reduce){.mq{overflow-x:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -374,12 +393,18 @@ details div{padding:0 22px 20px;font-size:16px;line-height:1.7;color:var(--mut)}
         <div class="eyebrow" style="color:#00E0FF">צריכים גם אתר?</div>
         <h2>אתר שלא רק נראה טוב, אלא עובד בשבילכם</h2>
         <p>רוב בוני האתרים בונים לכם עיצוב יפה ומשאירים אתכם לבד. אני בונה אתרים ודפי נחיתה שמתחברים אוטומטית לוואטסאפ, ליומן ולמערכת ניהול הלקוחות שלכם, כך שכל גולש שמשאיר פרטים הופך לליד שמטופל מיד.</p>
+        <ul class="chk"><li>מהיר ומותאם לנייד</li><li>כל פנייה ישר לוואטסאפ</li><li>כל ליד נשמר בטבלה</li></ul>
       </div>
-      <ol>
-        <li><i>1</i>אתר מהיר ומעוצב שמותאם לנייד</li>
-        <li><i>2</i>כל פנייה נשלחת אליכם לוואטסאפ</li>
-        <li><i>3</i>הלקוח מקבל מענה, והליד נשמר בטבלה</li>
-      </ol>
+      <div class="case">
+        <div class="dev">
+          <div class="bw"><div class="bb"><s></s><s></s><s></s><span>adirm2025.github.io/cds-projects</span></div><img src="work/cds-desktop.jpg" alt="אתר CDS פרויקטים במחשב" loading="lazy"></div>
+          <div class="ph"><img src="work/cds-mobile.jpg" alt="אתר CDS פרויקטים בנייד" loading="lazy"></div>
+        </div>
+        <div class="cmeta">
+          <div><small>פרויקט אמיתי שבניתי</small><b>CDS פרויקטים</b><span>ארונות פח ושילוט לבניינים</span></div>
+          <a class="clink" href="https://adirm2025.github.io/cds-projects/" target="_blank" rel="noopener">לצפייה באתר ↗</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
