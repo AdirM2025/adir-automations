@@ -62,9 +62,9 @@ h1{margin:18px 0 16px;font-size:clamp(40px,6vw,68px);line-height:1.02;font-weigh
 /* LOGOS */
 .logos{padding:26px 0 10px;text-align:center}
 .logos p{font-size:15px;color:var(--mut2);margin:0 0 18px;letter-spacing:.3px}
-.mq{position:relative;overflow:hidden;direction:ltr;padding:6px 0 16px}
+.mq{position:relative;overflow-x:hidden;overflow-y:hidden;direction:ltr;padding:6px 0 16px;scrollbar-width:none}.mq::-webkit-scrollbar{display:none}
 
-.mq div{display:flex;gap:18px;width:max-content;-webkit-animation:mq 32s linear infinite;animation:mq 32s linear infinite;will-change:transform;transform:translate3d(0,0,0)}
+.mq div{display:flex;gap:18px;width:max-content}
 .mq span{display:flex;align-items:center;gap:12px;padding:12px 22px;border-radius:16px;background:#fff;border:1px solid var(--line);font-weight:800;font-size:18px;box-shadow:0 10px 24px rgba(80,60,180,.08);direction:rtl}
 .mq img{width:34px;height:34px;object-fit:contain}
 @-webkit-keyframes mq{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}@keyframes mq{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
@@ -187,7 +187,7 @@ details div{padding:0 22px 20px;font-size:16px;line-height:1.7;color:var(--mut)}
  .stats b{font-size:22px}
  .stats span{font-size:12px;line-height:1.35;max-width:none;margin-top:2px}
  .logos{padding:18px 0 0}
- .mq div{animation-duration:22s;gap:12px}
+ .mq div{gap:12px}
  .mq span{font-size:15px;padding:9px 16px}.mq img{width:26px;height:26px}
  .pain{padding:44px 0 20px}.head{margin-bottom:24px}
  .pc{transform:none;padding:20px 18px}
@@ -433,11 +433,11 @@ details div{padding:0 22px 20px;font-size:16px;line-height:1.7;color:var(--mut)}
       <div class="eyebrow" style="color:var(--pk)">נעים מאוד</div>
       <h2>אני אדיר</h2>
       <div class="role">בונה מערכות ופתרונות AI לעסקים וארגונים</div>
-      <p class="ap">אני מתכנן ובונה מערכות חכמות שחוסכות זמן וכסף: אוטומציות, דשבורדים, עוזרי AI ואתרים שעובדים בשבילכם. בלי ז׳רגון ובלי סיבוכים, עם ליווי אישי לאורך כל הדרך.</p>
+      <p class="ap">אני מתכנן ובונה מערכות חכמות שחוסכות זמן וכסף: אוטומציות, דשבורדים, עוזרי AI ואתרים שעובדים בשבילכם, עם ליווי אישי לאורך כל הדרך.</p>
       <div class="facts">
         <div><i style="--c:#6D4AFF"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9l-4.6 1.9L12 15.5l-1.9-4.6L5.5 9l4.6-1.4z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></i><span><b>AI בארגון</b>מערכת שחברה שלמה עובדת איתה כל יום</span></div>
         <div><i style="--c:#E0189A"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg></i><span><b>מקצה לקצה</b>מאפיון ובנייה ועד עלייה לאוויר וליווי</span></div>
-        <div><i style="--c:#00A9C7"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></i><span><b>B.A מערכות מידע</b>ידע טכני עמוק, בשפה פשוטה</span></div>
+        <div><i style="--c:#00A9C7"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></i><span><b>תואר במערכות מידע</b>ידע טכני עמוק, בשפה פשוטה</span></div>
       </div>
     </div>
   </div>
@@ -489,6 +489,12 @@ const LOGOS=[['excel','Excel'],['sheets','Google Sheets'],['whatsapp','WhatsApp'
 const L={'Excel':'excel','Google Sheets':'sheets','WhatsApp':'whatsapp','Facebook':'facebook','Gmail':'gmail','Google Calendar':'calendar','Instagram':'instagram'};
 const lg=LOGOS.map(([f,n])=>`<span><img src="logos/${f}.png" alt="">${n}</span>`).join('');
 document.getElementById('mq').innerHTML=lg+lg;
+(()=>{const box=document.querySelector('.mq'),row=document.getElementById('mq');
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches){box.style.overflowX='auto';return}
+ let x=0,last=0;const sp=()=>innerWidth<640?38:46;
+ function step(t){const dt=last?Math.min(t-last,50):16;last=t;const half=row.scrollWidth/2;
+  x+=sp()*dt/1000;if(half>0&&x>=half)x-=half;box.scrollLeft=x;requestAnimationFrame(step)}
+ requestAnimationFrame(step)})();
 const msg=encodeURIComponent('היי אדיר, ראיתי את הדף שלך ואשמח לשיחת היכרות');
 ['waBtn','fab'].forEach(i=>{document.getElementById(i).href='https://wa.me/972507652877?text='+msg});
 const D=[
