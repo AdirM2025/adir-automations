@@ -380,17 +380,49 @@ details div{padding:0 22px 20px;font-size:16px;line-height:1.7;color:var(--mut)}
 .world canvas{width:100%!important;height:100%!important;display:block;-webkit-mask-image:linear-gradient(to bottom,#000 82%,transparent);mask-image:linear-gradient(to bottom,#000 82%,transparent)}
 .world.front{z-index:3}
 @media (prefers-reduced-motion:reduce){.mq{overflow-x:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
-/* === v4: vivid pain cards with "after", process timeline, gradient CTA === */
-.pc:nth-child(1){--c:#FF4D7E}.pc:nth-child(2){--c:#FF8A00}.pc:nth-child(3){--c:#6D4AFF}.pc:nth-child(4){--c:#00A9C7}.pc:nth-child(5){--c:#16A34A}
-.pc{position:relative;overflow:hidden;display:flex;flex-direction:column;background:linear-gradient(170deg,color-mix(in srgb,var(--c) 12%,#fff) 0%,#fff 55%);border-color:color-mix(in srgb,var(--c) 28%,transparent);box-shadow:0 24px 50px color-mix(in srgb,var(--c) 20%,transparent)}
-.pc:before{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,var(--c),color-mix(in srgb,var(--c) 35%,#fff))}
-.pc .ic{display:grid;place-items:center;width:50px;height:50px;border-radius:16px;margin-bottom:14px;color:#fff;background:linear-gradient(140deg,var(--c),color-mix(in srgb,var(--c) 60%,#fff));box-shadow:0 10px 22px color-mix(in srgb,var(--c) 38%,transparent)}
-.pc .ic svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+/* === v5 pain: bento with live mini-screens === */
+.pc:nth-child(1){--c:#FF4D7E;--c2:#FF8A3D}.pc:nth-child(2){--c:#FF7A00;--c2:#FF3FA4}.pc:nth-child(3){--c:#6D4AFF;--c2:#E0189A}.pc:nth-child(4){--c:#00A9C7;--c2:#6D4AFF}.pc:nth-child(5){--c:#B23CFF;--c2:#FF4D7E}
+.pc{position:relative;display:flex;flex-direction:column;background:linear-gradient(165deg,color-mix(in srgb,var(--c) 11%,#fff),#fff 52%);border:1px solid color-mix(in srgb,var(--c) 22%,transparent);border-radius:26px;box-shadow:0 26px 60px color-mix(in srgb,var(--c) 18%,transparent)}
+.pc .ic{display:grid;place-items:center;width:50px;height:50px;border-radius:16px;margin-bottom:14px;color:#fff;background:linear-gradient(140deg,var(--c),var(--c2));box-shadow:0 12px 24px color-mix(in srgb,var(--c) 40%,transparent),inset 0 2px 0 rgba(255,255,255,.4)}
+.pc .ic svg,.ui svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .pc h3{color:var(--c)}
-.pc q{flex:1}
-.pc .af{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin:16px -20px -24px;padding:14px 20px 18px;background:linear-gradient(135deg,#ECFDF3,#E6FAFF);border-top:1px dashed rgba(22,163,74,.35);font-size:15px;font-weight:700;line-height:1.5;color:#0F5132}
-.pc .af em{display:inline-flex;align-items:center;gap:5px;font-style:normal;font-size:12px;font-weight:900;color:#fff;background:#16A34A;border-radius:999px;padding:2px 10px}
-.pc .af em:before{content:"✓"}
+.pc .af{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin-top:16px;font-size:15px;font-weight:800;line-height:1.5;color:var(--ink)}
+.pc .af em{display:inline-flex;align-items:center;gap:5px;font-style:normal;font-size:12px;font-weight:900;color:#fff;background:linear-gradient(90deg,var(--c),var(--c2));border-radius:999px;padding:2px 11px}
+.pc .af em:before{content:"✦"}
+.pc .ui{display:flex;width:100%;margin-top:6px;font-size:14px;font-weight:600}
+.ui small{display:block;font-size:12px;color:var(--mut2);font-weight:500}
+.ui.ntf,.ui.lead,.ui.chart{gap:10px;align-items:center;background:#fff;border-radius:16px;padding:12px 14px;box-shadow:0 12px 30px rgba(60,40,140,.14);border:1px solid var(--line)}
+.ui.ntf>i,.ui.lead>i{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:11px;color:#fff;background:linear-gradient(140deg,var(--c),var(--c2))}
+.ui.ntf>i svg,.ui.lead>i svg{width:18px;height:18px}
+.ui.wa{flex-direction:column;gap:8px;background:#EFE7DE url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20'%3E%3Ccircle cx='2' cy='2' r='1' fill='%23d9cfc3'/%3E%3C/svg%3E");border-radius:18px;padding:14px}
+.ui.wa .bub{align-self:flex-end;background:#D9FDD3;border-radius:14px 14px 14px 4px;padding:9px 12px 5px;max-width:88%;line-height:1.5;box-shadow:0 2px 4px rgba(0,0,0,.08)}
+.ui.wa .bub.in{align-self:flex-start;background:#fff;border-radius:14px 14px 4px 14px}
+.ui.wa .bub small{text-align:left;font-size:11px}
+.ui.wa .bub:not(.in) small{color:#53BDEB;font-weight:700}
+.ui.wa .bub.ok{font-weight:800}
+.ui.qa{flex-direction:column;gap:8px}
+.ui.qa span{border-radius:14px;padding:8px 12px;line-height:1.45}
+.ui.qa .q1{align-self:flex-start;background:#F1EEFF;border-radius:14px 14px 4px 14px}
+.ui.qa .a1{align-self:flex-end;color:#fff;background:linear-gradient(135deg,var(--c),var(--c2));border-radius:14px 14px 14px 4px}
+.ui.chart{justify-content:space-between;align-items:flex-end}
+.ui.chart .sb{display:flex;direction:ltr;align-items:flex-end;gap:5px;height:48px}
+.ui.chart .sb i{display:block;width:12px;height:var(--h);border-radius:4px 4px 2px 2px;background:linear-gradient(var(--c2),var(--c))}
+.ui.chart b{font-size:24px;font-weight:900;color:var(--c);text-align:left;direction:ltr}
+.pc .ui>*{animation:pop .5s cubic-bezier(.2,1.4,.4,1) backwards}
+.pc .ui>:nth-child(2){animation-delay:.6s}.pc .ui>:nth-child(3){animation-delay:1.3s}.pc .ui>:nth-child(4){animation-delay:2s}
+.js .pc:not(.in) .ui>*{animation-play-state:paused}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.94)}}
+@media(min-width:1101px){
+ .pg{grid-template-columns:1.2fr 1fr 1fr;gap:18px}
+ .pc:nth-child(2){grid-column:1;grid-row:1/3}
+ .pc:nth-child(1){grid-column:2;grid-row:1}.pc:nth-child(3){grid-column:3;grid-row:1}
+ .pc:nth-child(4){grid-column:2;grid-row:2}.pc:nth-child(5){grid-column:3;grid-row:2}
+ .pc:nth-child(2) h3{font-size:32px}
+ .pc:nth-child(2) .ui.wa{flex:1;justify-content:flex-end;font-size:15px;padding:18px}
+}
+@media(min-width:761px) and (max-width:1100px){.pg .pc:nth-child(2){grid-column:span 2;order:-1}.pg .pc:last-child{grid-column:auto}}
+@media(max-width:760px){.pg .pc:nth-child(2){order:-1}}
+/* === v4: process timeline, gradient CTA === */
 .sg{position:relative}
 .sg .flow{position:absolute;top:0;inset-inline:12.5%;width:75%;height:40px;overflow:visible}
 .flow path{fill:none;stroke-width:4;stroke-linecap:round;vector-effect:non-scaling-stroke}
@@ -489,11 +521,11 @@ a,button,summary,input{touch-action:manipulation}
   <div class="wrap">
     <div class="head"><div class="eyebrow" style="color:#FF5C8A">נשמע מוכר?</div><h2 class="t">הזמן שלכם נשרף על דברים<br>שמחשב יכול לעשות לבד</h2></div>
     <div class="pg">
-      <div class="pc"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><h3>בזבוז זמן</h3><b>כל שבוע מחדש</b><q>"אני מעתיק נתונים בין אקסלים ומרכיב דוחות ידנית"</q><span class="af"><em>אחרי</em>דוח מוכן מגיע אליכם לבד, כל בוקר</span></div>
-      <div class="pc"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2v20M4.9 6.5l14.2 11M4.9 17.5l14.2-11"/></svg></i><h3>לידים מתקררים</h3><b>עד שחוזרים ללקוח</b><q>"פניות נכנסות בערב ואני חוזר אליהן רק אחרי יום־יומיים"</q><span class="af"><em>אחרי</em>כל ליד מקבל מענה בוואטסאפ תוך שניות</span></div>
-      <div class="pc"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17 2l3 3-3 3"/><path d="M4 11V9a4 4 0 0 1 4-4h12"/><path d="M7 22l-3-3 3-3"/><path d="M20 13v2a4 4 0 0 1-4 4H4"/></svg></i><h3>תקליט שבור</h3><b>אותן שאלות כל יום</b><q>"אני עונה שוב ושוב על מחיר, שעות פעילות וזמינות"</q><span class="af"><em>אחרי</em>נציג AI עונה על השאלות הקבועות, 24/7</span></div>
-      <div class="pc"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></i><h3>חוסר שליטה</h3><b>בלי תמונת מצב</b><q>"אין לי מושג בזמן אמת אם החודש הזה באמת רווחי"</q><span class="af"><em>אחרי</em>דשבורד חי: הכנסות, הוצאות ורווח</span></div>
-      <div class="pc"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></i><h3>אתר מיושן</h3><b>שלא מביא פניות</b><q>"האתר שלי נראה כמו כרטיס ביקור ולא מביא לקוחות"</q><span class="af"><em>אחרי</em>אתר שמחובר לוואטסאפ ומביא פניות</span></div>
+      <div class="pc"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><h3>בזבוז זמן</h3><b>כל שבוע מחדש</b><q>"אני מעתיק נתונים בין אקסלים ומרכיב דוחות ידנית"</q><span class="af"><em>אחרי</em>דוח מוכן מגיע אליכם לבד, כל בוקר</span><span class="ui ntf"><i><svg viewBox="0 0 24 24"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13h6M9 17h4"/></svg></i><span><b>הדוח השבועי מוכן</b><small>נשלח למייל · 08:00</small></span></span></div>
+      <div class="pc"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2v20M4.9 6.5l14.2 11M4.9 17.5l14.2-11"/></svg></i><h3>לידים מתקררים</h3><b>עד שחוזרים ללקוח</b><q>"פניות נכנסות בערב ואני חוזר אליהן רק אחרי יום־יומיים"</q><span class="af"><em>אחרי</em>כל ליד מקבל מענה בוואטסאפ תוך שניות</span><span class="ui wa"><span class="bub in">היי, רציתי לשאול על מחיר ותור פנוי<small>21:47</small></span><span class="bub">היי דנה! קיבלנו את הפנייה. יש תור פנוי מחר ב־10:00, לקבוע?<small>21:47 ✓✓</small></span><span class="bub in">כן, מעולה!<small>21:48</small></span><span class="bub ok">📅 נקבע: מחר 10:00<small>21:48 ✓✓</small></span></span></div>
+      <div class="pc"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17 2l3 3-3 3"/><path d="M4 11V9a4 4 0 0 1 4-4h12"/><path d="M7 22l-3-3 3-3"/><path d="M20 13v2a4 4 0 0 1-4 4H4"/></svg></i><h3>תקליט שבור</h3><b>אותן שאלות כל יום</b><q>"אני עונה שוב ושוב על מחיר, שעות פעילות וזמינות"</q><span class="af"><em>אחרי</em>נציג AI עונה על השאלות הקבועות, 24/7</span><span class="ui qa"><span class="q1">כמה עולה טיפול?</span><span class="a1">₪180, ויש תור פנוי מחר ב־10:00</span></span></div>
+      <div class="pc"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></i><h3>חוסר שליטה</h3><b>בלי תמונת מצב</b><q>"אין לי מושג בזמן אמת אם החודש הזה באמת רווחי"</q><span class="af"><em>אחרי</em>דשבורד חי: הכנסות, הוצאות ורווח</span><span class="ui chart"><span class="sb"><i style="--h:40%"></i><i style="--h:55%"></i><i style="--h:48%"></i><i style="--h:70%"></i><i style="--h:88%"></i></span><b>+18%<small>רווח החודש</small></b></span></div>
+      <div class="pc"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></i><h3>אתר מיושן</h3><b>שלא מביא פניות</b><q>"האתר שלי נראה כמו כרטיס ביקור ולא מביא לקוחות"</q><span class="af"><em>אחרי</em>אתר שמחובר לוואטסאפ ומביא פניות</span><span class="ui lead"><i><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></i><span><b>פנייה חדשה מהאתר</b><small>נשלחה לוואטסאפ שלכם</small></span></span></div>
     </div>
     <div class="swipe">החליקו לעוד ←</div>
   </div>
