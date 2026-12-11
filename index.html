@@ -458,6 +458,23 @@ a,button,summary,input{touch-action:manipulation}
 .btn{transition:transform .15s,box-shadow .15s}
 .btn:hover{transform:translateY(-2px)}
 
+/* === v5: step mini-screens (A) + FAQ colour band (B) === */
+.mui{display:flex;margin-top:16px;border-radius:14px;background:#fff;border:1px solid var(--line);box-shadow:0 12px 26px rgba(60,40,140,.12);padding:10px 12px;font-size:13px;align-items:center;gap:8px;position:relative;z-index:1}
+.mui i{font-style:normal;font-weight:900;font-size:12px;color:#fff;background:linear-gradient(90deg,var(--c),color-mix(in srgb,var(--c) 50%,#FF3FA4));border-radius:999px;padding:2px 9px;margin-inline-start:auto}
+.mui.cal{flex-wrap:wrap}.mui.cal strong{width:100%}.mui.cal span{color:var(--mut2)}
+.mui.doc{flex-direction:column;align-items:stretch;gap:6px}.mui.doc .ln{height:7px;border-radius:4px;background:#ECE8FF}.mui.doc .ln.s{width:60%}.mui.doc i{align-self:flex-start;margin:4px 0 0}
+.mui.prog{flex-direction:column;align-items:stretch;gap:8px}.mui.prog .bar{height:9px;border-radius:9px;background:#F1EEFF;overflow:hidden}.mui.prog .bar span{display:block;height:100%;width:75%;border-radius:9px;background:linear-gradient(90deg,var(--c),#FF3FA4);animation:grow 2.4s ease-out backwards}.mui.prog .apps{display:flex;gap:6px}.mui.prog img{width:26px;height:26px;padding:4px;border-radius:8px;background:#F6F4FF}
+.mui.live i{width:10px;height:10px;padding:0;border-radius:50%;margin:0;background:#FF3FA4;animation:png 1.6s infinite}.mui.live strong{color:#FF3FA4}.mui.live span{color:var(--mut2)}
+@keyframes png{0%{box-shadow:0 0 0 0 rgba(255,63,164,.6)}70%,100%{box-shadow:0 0 0 10px rgba(255,63,164,0)}}
+@keyframes grow{from{width:0}}
+@media(max-width:760px){.mui{grid-column:2}}
+.faq{position:relative;isolation:isolate;max-width:none;padding:50px max(28px,calc(50% - 450px)) 56px;margin:30px 0}
+.faq:before{content:"";position:absolute;inset:0 20px;z-index:-1;border-radius:48px;background:radial-gradient(50% 70% at 90% 10%,#FF8A3D,transparent 60%),radial-gradient(50% 70% at 10% 90%,#00C2E0,transparent 60%),linear-gradient(120deg,#6D4AFF,#B23CFF 45%,#FF3FA4)}
+.faq h2{color:#fff}
+.faq details{background:rgba(255,255,255,.92);border:0;box-shadow:0 16px 36px rgba(40,10,110,.25)}
+.faq details[open]{background:#fff}
+.faq summary:after{display:grid;place-items:center;flex:none;width:30px;height:30px;border-radius:50%;font-size:22px;color:#fff;background:linear-gradient(140deg,#6D4AFF,#FF3FA4)}
+@media(max-width:760px){.faq{padding:36px 22px 40px}.faq:before{inset:0 8px;border-radius:32px}}
 </style>
 </head>
 <body>
@@ -639,22 +656,23 @@ a,button,summary,input{touch-action:manipulation}
   <div class="wrap">
     <div class="head"><div class="eyebrow" style="color:#FF4FD8">פשוט מההתחלה</div><h2 class="t">מרעיון למערכת שעובדת, ב־4 צעדים</h2></div>
     <div class="sg"><svg class="flow" aria-hidden="true" viewBox="0 0 1000 40" preserveAspectRatio="none"><defs><linearGradient id="fg" x1="1" x2="0"><stop offset="0" stop-color="#6D4AFF"/><stop offset=".5" stop-color="#E0189A"/><stop offset="1" stop-color="#FF8A00"/></linearGradient></defs><path class="fl0" d="M10 20H990"/><path class="fl1" d="M990 20H10"/></svg>
-      <div class="st"><b>01</b><h3>שיחת היכרות ואפיון</h3><p>מבינים איפה נשרף לכם הזמן ומה העסק צריך: אתר חדש, אוטומציה או שילוב של שניהם.</p></div>
-      <div class="st"><b>02</b><h3>הצעה ותוכנית עבודה</h3><p>הצעת מחיר ברורה בכתב, בלי אותיות קטנות, עם לוח זמנים מסודר.</p></div>
-      <div class="st"><b>03</b><h3>בנייה, חיבור ובדיקות</h3><p>אני מקים את האתר או המערכת, מחבר את הכלים שלכם ומוודא שהכל רץ חלק.</p></div>
-      <div class="st"><b>04</b><h3>עלייה לאוויר וליווי</h3><p>אתם מתחילים לחסוך זמן ולקבל פניות, ואני נשאר זמין לכל שאלה או שדרוג.</p></div>
+      <div class="st"><b>01</b><h3>שיחת היכרות ואפיון</h3><p>מבינים איפה נשרף לכם הזמן ומה העסק צריך: אתר חדש, אוטומציה או שילוב של שניהם.</p><span class="mui cal"><strong>שיחת היכרות</strong><span>מחר · 18:00</span><i>✓ נקבע</i></span></div>
+      <div class="st"><b>02</b><h3>הצעה ותוכנית עבודה</h3><p>הצעת מחיר ברורה בכתב, בלי אותיות קטנות, עם לוח זמנים מסודר.</p><span class="mui doc"><span class="ln"></span><span class="ln s"></span><span class="ln"></span><i>✓ אושרה</i></span></div>
+      <div class="st"><b>03</b><h3>בנייה, חיבור ובדיקות</h3><p>אני מקים את האתר או המערכת, מחבר את הכלים שלכם ומוודא שהכל רץ חלק.</p><span class="mui prog"><span class="bar"><span></span></span><span class="apps"><img src="logos/whatsapp.png" alt="" width="20" height="20"><img src="logos/sheets.png" alt="" width="20" height="20"><img src="logos/calendar.png" alt="" width="20" height="20"></span></span></div>
+      <div class="st"><b>04</b><h3>עלייה לאוויר וליווי</h3><p>אתם מתחילים לחסוך זמן ולקבל פניות, ואני נשאר זמין לכל שאלה או שדרוג.</p><span class="mui live"><i></i><strong>באוויר</strong><span>פנייה ראשונה התקבלה</span></span></div>
     </div>
   </div>
 </section>
 
 <section class="sec faq" id="faq">
   <h2>שאלות שכולם שואלים</h2>
+  <div class="fl">
   <details open><summary>אני צריך להבין בטכנולוגיה?</summary><div>ממש לא. אתם מספרים לי מה גוזל לכם זמן, ואני בונה הכל ומדריך אתכם בשפה פשוטה עד שזה מרגיש טבעי.</div></details>
   <details><summary>אתה בונה גם אתרים?</summary><div>כן. אתרים ודפי נחיתה שמחוברים לוואטסאפ, ליומן ולמערכת ניהול הלקוחות שלכם, כך שכל פנייה מטופלת מיד.</div></details>
   <details><summary>כמה זה עולה?</summary><div>תלוי בהיקף. אחרי שיחת ההיכרות תקבלו הצעה מסודרת בכתב, עם מחיר סופי.</div></details>
   <details><summary>כמה זמן לוקח עד שזה עובד?</summary><div>תלוי במה שבונים. בהצעה תקבלו לוח זמנים ברור, ולאורך הדרך תראו התקדמות.</div></details>
   <details><summary>צריך להחליף את התוכנות שיש לי?</summary><div>לרוב לא. אני בונה על הכלים שכבר יש לכם, כמו אקסל, וואטסאפ, גוגל או מערכת הקופה, ומחבר ביניהם.</div></details>
-  <details><summary>מה קורה עם המידע של הלקוחות שלי?</summary><div>המידע נשאר בחשבונות שלכם. אני בונה עם הרשאות מסודרות ובלי לשמור מידע רגיש שלא צריך.</div></details>
+  <details><summary>מה קורה עם המידע של הלקוחות שלי?</summary><div>המידע נשאר בחשבונות שלכם. אני בונה עם הרשאות מסודרות ובלי לשמור מידע רגיש שלא צריך.</div></details></div>
 </section>
 
 <section class="sec cta" id="contact">
