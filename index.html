@@ -6,6 +6,17 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="אדיר בונה לעסקים אתרים, אוטומציות, נציגי AI ודשבורדים שעושים את העבודה הסיזיפית לבד. שישה סרטוני הדגמה, מחשבון חיסכון ושיחת היכרות חינם.">
 <script>document.documentElement.classList.add('js')</script>
+<meta name="theme-color" content="#F4F1FF">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="אדיר | אתרים ואוטומציות לעסקים">
+<meta property="og:description" content="העסק שלכם עובד, גם כשאתם לא. אתרים, אוטומציות, נציגי AI ודשבורדים לעסקים. שיחת היכרות חינם.">
+<meta property="og:url" content="https://adirm2025.github.io/adir-automations/">
+<meta property="og:image" content="https://adirm2025.github.io/adir-automations/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://adirm2025.github.io/adir-automations/">
 <title>אדיר | אוטומציות ודשבורדים לעסקים</title>
 <meta name="claude:search" content="דף נחיתה בעברית לשירותי אוטומציה, דשבורדים ואתרים חכמים לעסקים קטנים ובינוניים. כולל שישה סרטוני הדגמה עם קריינות וכתוביות, שאלות נפוצות וכפתורי יצירת קשר בוואטסאפ ובטלפון. עיצוב בהיר וצבעוני עם אלמנטים תלת־ממדיים.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -273,9 +284,9 @@ details div{padding:0 22px 20px;font-size:16px;line-height:1.7;color:var(--mut)}
 .bb{direction:ltr;display:flex;align-items:center;gap:6px;padding:9px 12px;background:#1d1a2e}
 .bb s{width:9px;height:9px;border-radius:50%;background:#ff5f57}.bb s:nth-child(2){background:#febc2e}.bb s:nth-child(3){background:#28c840}
 .bb span{margin-left:10px;flex:1;font-size:11px;color:#a9a3c9;background:rgba(255,255,255,.07);border-radius:6px;padding:4px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.bw img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.bw img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top}
 .ph{position:absolute;left:0;bottom:0;width:27%;border-radius:22px;padding:5px;background:#0b0b0b;box-shadow:0 26px 50px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.18)}
-.ph img{display:block;width:100%;aspect-ratio:9/19;object-fit:cover;object-position:top;border-radius:17px}
+.ph img{display:block;width:100%;height:auto;aspect-ratio:9/19;object-fit:cover;object-position:top;border-radius:17px}
 .cmeta{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 16px;border-radius:18px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)}
 .cmeta small{display:block;font-size:12px;color:#00E0FF;font-weight:800}
 .cmeta b{display:block;font-size:19px}
@@ -369,9 +380,56 @@ details div{padding:0 22px 20px;font-size:16px;line-height:1.7;color:var(--mut)}
 .world canvas{width:100%!important;height:100%!important;display:block;-webkit-mask-image:linear-gradient(to bottom,#000 82%,transparent);mask-image:linear-gradient(to bottom,#000 82%,transparent)}
 .world.front{z-index:3}
 @media (prefers-reduced-motion:reduce){.mq{overflow-x:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+/* === v4: vivid pain cards with "after", process timeline, gradient CTA === */
+.pc:nth-child(1){--c:#FF4D7E}.pc:nth-child(2){--c:#FF8A00}.pc:nth-child(3){--c:#6D4AFF}.pc:nth-child(4){--c:#00A9C7}.pc:nth-child(5){--c:#16A34A}
+.pc{position:relative;overflow:hidden;display:flex;flex-direction:column;background:linear-gradient(170deg,color-mix(in srgb,var(--c) 12%,#fff) 0%,#fff 55%);border-color:color-mix(in srgb,var(--c) 28%,transparent);box-shadow:0 24px 50px color-mix(in srgb,var(--c) 20%,transparent)}
+.pc:before{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,var(--c),color-mix(in srgb,var(--c) 35%,#fff))}
+.pc .ic{display:grid;place-items:center;width:50px;height:50px;border-radius:16px;margin-bottom:14px;color:#fff;background:linear-gradient(140deg,var(--c),color-mix(in srgb,var(--c) 60%,#fff));box-shadow:0 10px 22px color-mix(in srgb,var(--c) 38%,transparent)}
+.pc .ic svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.pc h3{color:var(--c)}
+.pc q{flex:1}
+.pc .af{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin:16px -20px -24px;padding:14px 20px 18px;background:linear-gradient(135deg,#ECFDF3,#E6FAFF);border-top:1px dashed rgba(22,163,74,.35);font-size:15px;font-weight:700;line-height:1.5;color:#0F5132}
+.pc .af em{display:inline-flex;align-items:center;gap:5px;font-style:normal;font-size:12px;font-weight:900;color:#fff;background:#16A34A;border-radius:999px;padding:2px 10px}
+.pc .af em:before{content:"✓"}
+.sg{position:relative}
+.sg .flow{position:absolute;top:0;inset-inline:12.5%;width:75%;height:40px;overflow:visible}
+.flow path{fill:none;stroke-width:4;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.flow .fl0{stroke:rgba(109,74,255,.16)}
+.flow .fl1{stroke:url(#fg);stroke-dasharray:70 930;animation:flw 3.4s linear infinite}
+@keyframes flw{from{stroke-dashoffset:-1000}to{stroke-dashoffset:0}}
+.st:nth-child(2){--c:#6D4AFF}.st:nth-child(3){--c:#E0189A}.st:nth-child(4){--c:#FF8A00}.st:nth-child(5){--c:#00A9C7}
+.st{position:relative;overflow:hidden}
+.st:after{content:"";position:absolute;width:170px;height:170px;border-radius:50%;background:var(--c);opacity:.13;filter:blur(32px);top:-70px;left:-60px;pointer-events:none}
+@media(min-width:1001px){
+ .proc .sg{padding-top:62px}
+ .st{overflow:visible}.st:after{display:none}
+ .st b{position:absolute;top:-62px;left:50%;transform:translateX(-50%);width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-size:17px;color:#fff;background:linear-gradient(140deg,var(--c),color-mix(in srgb,var(--c) 55%,#fff));box-shadow:0 0 0 6px var(--bg),0 10px 26px color-mix(in srgb,var(--c) 45%,transparent)}
+ .st h3{margin-top:2px}
+ .st{border-top:4px solid var(--c)}
+}
+@media(max-width:1000px){.sg .flow{display:none}}
+@media(max-width:760px){.st:after{display:none}.st b{background:linear-gradient(140deg,var(--c),color-mix(in srgb,var(--c) 55%,#fff))!important;color:#fff!important}}
+.cb{background:linear-gradient(120deg,#6D4AFF 0%,#A43CFF 42%,#FF3FA4 76%,#FF8A3D 100%)}
+.cb .orb{position:absolute;inset:0;pointer-events:none}
+.cb .orb img{position:absolute;width:48px;height:48px;padding:10px;border-radius:15px;background:#fff;box-shadow:0 14px 28px rgba(40,10,90,.32);animation:flt 6s ease-in-out infinite}
+.orb img:nth-child(1){top:12%;left:37%}.orb img:nth-child(2){top:64%;left:41%;animation-delay:-1.2s}.orb img:nth-child(3){top:30%;left:44%;animation-delay:-2.4s}
+.orb img:nth-child(4){top:70%;left:33%;animation-delay:-3.6s}.orb img:nth-child(5){top:40%;left:33%;animation-delay:-4.8s}
+@keyframes flt{50%{transform:translateY(-10px) rotate(-6deg)}}
+@media(max-width:1100px){.cb .orb{display:none}}
+/* audit fixes */
+h1,h2,h3{text-wrap:balance}
+p,q{text-wrap:pretty}
+a,button,summary,input{touch-action:manipulation}
+:focus-visible{outline:3px solid var(--pu);outline-offset:3px;border-radius:10px}
+.skip{position:absolute;top:-60px;right:16px;z-index:100;background:var(--pu);color:#fff;font-weight:800;padding:10px 16px;border-radius:12px;text-decoration:none}
+.skip:focus{top:12px}
+.btn{transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+
 </style>
 </head>
 <body>
+<a class="skip" href="#demos">דלגו לתוכן</a>
 <div class="blob" style="width:760px;height:760px;background:rgba(109,74,255,.28);left:-240px;top:-260px"></div>
 <div class="blob" style="width:700px;height:700px;background:rgba(0,194,224,.22);right:-220px;bottom:-240px"></div>
 <div class="blob" style="width:520px;height:520px;background:rgba(224,24,154,.14);right:380px;top:-200px"></div>
@@ -431,11 +489,11 @@ details div{padding:0 22px 20px;font-size:16px;line-height:1.7;color:var(--mut)}
   <div class="wrap">
     <div class="head"><div class="eyebrow" style="color:#FF5C8A">נשמע מוכר?</div><h2 class="t">הזמן שלכם נשרף על דברים<br>שמחשב יכול לעשות לבד</h2></div>
     <div class="pg">
-      <div class="pc"><h3>בזבוז זמן</h3><b>כל שבוע מחדש</b><q>"אני מעתיק נתונים בין אקסלים ומרכיב דוחות ידנית"</q></div>
-      <div class="pc"><h3>לידים מתקררים</h3><b>עד שחוזרים ללקוח</b><q>"פניות נכנסות בערב ואני חוזר אליהן רק אחרי יום־יומיים"</q></div>
-      <div class="pc"><h3>תקליט שבור</h3><b>אותן שאלות כל יום</b><q>"אני עונה שוב ושוב על מחיר, שעות פעילות וזמינות"</q></div>
-      <div class="pc"><h3>חוסר שליטה</h3><b>בלי תמונת מצב</b><q>"אין לי מושג בזמן אמת אם החודש הזה באמת רווחי"</q></div>
-      <div class="pc"><h3>אתר מיושן</h3><b>שלא מביא פניות</b><q>"האתר שלי נראה כמו כרטיס ביקור ולא מביא לקוחות"</q></div>
+      <div class="pc"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><h3>בזבוז זמן</h3><b>כל שבוע מחדש</b><q>"אני מעתיק נתונים בין אקסלים ומרכיב דוחות ידנית"</q><span class="af"><em>אחרי</em>דוח מוכן מגיע אליכם לבד, כל בוקר</span></div>
+      <div class="pc"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2v20M4.9 6.5l14.2 11M4.9 17.5l14.2-11"/></svg></i><h3>לידים מתקררים</h3><b>עד שחוזרים ללקוח</b><q>"פניות נכנסות בערב ואני חוזר אליהן רק אחרי יום־יומיים"</q><span class="af"><em>אחרי</em>כל ליד מקבל מענה בוואטסאפ תוך שניות</span></div>
+      <div class="pc"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17 2l3 3-3 3"/><path d="M4 11V9a4 4 0 0 1 4-4h12"/><path d="M7 22l-3-3 3-3"/><path d="M20 13v2a4 4 0 0 1-4 4H4"/></svg></i><h3>תקליט שבור</h3><b>אותן שאלות כל יום</b><q>"אני עונה שוב ושוב על מחיר, שעות פעילות וזמינות"</q><span class="af"><em>אחרי</em>נציג AI עונה על השאלות הקבועות, 24/7</span></div>
+      <div class="pc"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></i><h3>חוסר שליטה</h3><b>בלי תמונת מצב</b><q>"אין לי מושג בזמן אמת אם החודש הזה באמת רווחי"</q><span class="af"><em>אחרי</em>דשבורד חי: הכנסות, הוצאות ורווח</span></div>
+      <div class="pc"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></i><h3>אתר מיושן</h3><b>שלא מביא פניות</b><q>"האתר שלי נראה כמו כרטיס ביקור ולא מביא לקוחות"</q><span class="af"><em>אחרי</em>אתר שמחובר לוואטסאפ ומביא פניות</span></div>
     </div>
     <div class="swipe">החליקו לעוד ←</div>
   </div>
@@ -516,8 +574,8 @@ details div{padding:0 22px 20px;font-size:16px;line-height:1.7;color:var(--mut)}
       </div>
       <div class="case">
         <div class="dev">
-          <div class="bw"><div class="bb"><s></s><s></s><s></s><span>adirm2025.github.io/cds-projects</span></div><img src="work/cds-desktop.jpg" alt="אתר CDS פרויקטים במחשב" loading="lazy"></div>
-          <div class="ph"><img src="work/cds-mobile.jpg" alt="אתר CDS פרויקטים בנייד" loading="lazy"></div>
+          <div class="bw"><div class="bb"><s></s><s></s><s></s><span>adirm2025.github.io/cds-projects</span></div><img width="1152" height="720" src="work/cds-desktop.jpg" alt="אתר CDS פרויקטים במחשב" loading="lazy"></div>
+          <div class="ph"><img width="390" height="844" src="work/cds-mobile.jpg" alt="אתר CDS פרויקטים בנייד" loading="lazy"></div>
         </div>
         <div class="cmeta">
           <div><small>פרויקט אמיתי שבניתי</small><b>CDS פרויקטים</b><span>ארונות פח ושילוט לבניינים</span></div>
@@ -530,7 +588,7 @@ details div{padding:0 22px 20px;font-size:16px;line-height:1.7;color:var(--mut)}
 
 <section class="sec about">
   <div class="wrap ab">
-    <div class="pic" id="aboutPic"><img src="work/adir.jpg" alt="אדיר"></div>
+    <div class="pic" id="aboutPic"><img width="600" height="700" src="work/adir.jpg" alt="אדיר"></div>
     <div class="tx">
       <div class="eyebrow" style="color:var(--pk)">נעים מאוד</div>
       <h2>אני אדיר</h2>
@@ -548,7 +606,7 @@ details div{padding:0 22px 20px;font-size:16px;line-height:1.7;color:var(--mut)}
 <section class="sec proc">
   <div class="wrap">
     <div class="head"><div class="eyebrow" style="color:#FF4FD8">פשוט מההתחלה</div><h2 class="t">מרעיון למערכת שעובדת, ב־4 צעדים</h2></div>
-    <div class="sg">
+    <div class="sg"><svg class="flow" aria-hidden="true" viewBox="0 0 1000 40" preserveAspectRatio="none"><defs><linearGradient id="fg" x1="1" x2="0"><stop offset="0" stop-color="#6D4AFF"/><stop offset=".5" stop-color="#E0189A"/><stop offset="1" stop-color="#FF8A00"/></linearGradient></defs><path class="fl0" d="M10 20H990"/><path class="fl1" d="M990 20H10"/></svg>
       <div class="st"><b>01</b><h3>שיחת היכרות ואפיון</h3><p>מבינים איפה נשרף לכם הזמן ומה העסק צריך: אתר חדש, אוטומציה או שילוב של שניהם.</p></div>
       <div class="st"><b>02</b><h3>הצעה ותוכנית עבודה</h3><p>הצעת מחיר ברורה בכתב, בלי אותיות קטנות, עם לוח זמנים מסודר.</p></div>
       <div class="st"><b>03</b><h3>בנייה, חיבור ובדיקות</h3><p>אני מקים את האתר או המערכת, מחבר את הכלים שלכם ומוודא שהכל רץ חלק.</p></div>
@@ -569,7 +627,7 @@ details div{padding:0 22px 20px;font-size:16px;line-height:1.7;color:var(--mut)}
 
 <section class="sec cta" id="contact">
   <div class="wrap">
-    <div class="cb">
+    <div class="cb"><div class="orb" aria-hidden="true"><img src="logos/whatsapp.png" alt="" width="28" height="28"><img src="logos/sheets.png" alt="" width="28" height="28"><img src="logos/gmail.png" alt="" width="28" height="28"><img src="logos/calendar.png" alt="" width="28" height="28"><img src="logos/instagram.png" alt="" width="28" height="28"></div>
       <div class="l">
         <h2>מה הדבר שהכי גוזל לכם זמן?<br>בואו נהפוך אותו לאוטומטי.</h2>
         <p>שיחת היכרות של 15 דקות, בלי התחייבות.</p>
@@ -588,7 +646,7 @@ details div{padding:0 22px 20px;font-size:16px;line-height:1.7;color:var(--mut)}
 <script>
 const LOGOS=[['excel','Excel'],['sheets','Google Sheets'],['whatsapp','WhatsApp'],['facebook','Facebook'],['instagram','Instagram'],['gmail','Gmail'],['calendar','Google Calendar']];
 const L={'Excel':'excel','Google Sheets':'sheets','WhatsApp':'whatsapp','Facebook':'facebook','Gmail':'gmail','Google Calendar':'calendar','Instagram':'instagram'};
-const lg=LOGOS.map(([f,n])=>`<span><img src="logos/${f}.png" alt="">${n}</span>`).join('');
+const lg=LOGOS.map(([f,n])=>`<span><img src="logos/${f}.png" alt="" width="28" height="28">${n}</span>`).join('');
 document.getElementById('mq').innerHTML=lg+lg;
 (()=>{const box=document.querySelector('.mq'),row=document.getElementById('mq');
  if(matchMedia('(prefers-reduced-motion:reduce)').matches){box.style.overflowX='auto';return}
@@ -617,7 +675,7 @@ function pick(i,play){
   document.getElementById('dp').textContent=d.p;
   document.getElementById('df').textContent=d.f;
   document.getElementById('dr').textContent=d.r;
-  document.getElementById('dc').innerHTML=d.tools.map(n=>L[n]?`<span><img src="logos/${L[n]}.png" alt="">${n}</span>`:`<span>${n}</span>`).join('');
+  document.getElementById('dc').innerHTML=d.tools.map(n=>L[n]?`<span><img src="logos/${L[n]}.png" alt="" width="28" height="28">${n}</span>`:`<span>${n}</span>`).join('');
   if(play){const p=dv.play();if(p&&p.catch)p.catch(()=>{})}
 }
 tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(b)pick(+b.dataset.i,true)});
