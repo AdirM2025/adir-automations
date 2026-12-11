@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="format-detection" content="telephone=no">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="אדיר בונה לעסקים אתרים, אוטומציות, נציגי AI ודשבורדים שעושים את העבודה הסיזיפית לבד. שישה סרטוני הדגמה, מחשבון חיסכון ושיחת היכרות חינם.">
+<script>document.documentElement.classList.add('js')</script>
 <title>אדיר | אוטומציות ודשבורדים לעסקים</title>
 <meta name="claude:search" content="דף נחיתה בעברית לשירותי אוטומציה, דשבורדים ואתרים חכמים לעסקים קטנים ובינוניים. כולל שישה סרטוני הדגמה עם קריינות וכתוביות, שאלות נפוצות וכפתורי יצירת קשר בוואטסאפ ובטלפון. עיצוב בהיר וצבעוני עם אלמנטים תלת־ממדיים.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -319,7 +321,7 @@ details div{padding:0 22px 20px;font-size:16px;line-height:1.7;color:var(--mut)}
 .dq i{flex:none;width:28px;height:28px;border-radius:9px;background:linear-gradient(135deg,var(--pu),var(--pk));display:flex;align-items:center;justify-content:center}.dq i svg{width:16px;height:16px}
 .dq s{width:2px;height:18px;background:#00E0FF;animation:bl 1s steps(1) infinite}
 @keyframes bl{50%{opacity:0}}
-.dbx{margin-top:12px;border-radius:16px;background:#fff;color:var(--ink);padding:16px;opacity:0;transform:translateY(10px);transition:opacity .4s,transform .4s}
+.dbx{margin-top:12px;border-radius:16px;background:#fff;color:var(--ink);padding:16px;opacity:.3;transform:translateY(6px);transition:opacity .4s,transform .4s}
 .demo.show .dbx{opacity:1;transform:none}
 .dh{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}.dh b{font-size:16px}
 .ok{font-size:12px;font-weight:800;color:#15803D;background:#ECFDF3;padding:4px 10px;border-radius:999px;white-space:nowrap}
@@ -332,6 +334,40 @@ details div{padding:0 22px 20px;font-size:16px;line-height:1.7;color:var(--mut)}
 .bars i:nth-child(2){transition-delay:.05s}.bars i:nth-child(3){transition-delay:.1s}.bars i:nth-child(4){transition-delay:.15s}.bars i:nth-child(5){transition-delay:.2s}.bars i:nth-child(6){transition-delay:.25s}.bars i:nth-child(7){transition-delay:.3s}.bars i:nth-child(8){transition-delay:.35s}
 @media(max-width:900px){.pcard{grid-template-columns:1fr;padding:26px 20px;gap:26px;border-radius:26px}.demo{transform:none}}
 @media(max-width:640px){.cmp b{font-size:23px}.cmp>div:not(.arr){padding:12px}.pl p{font-size:16px}.bars{height:90px}}
+
+/* calculator */
+.calc{padding:50px 0}
+.cbox{display:grid;grid-template-columns:1.15fr 1fr;gap:28px;background:#fff;border:1px solid var(--line);border-radius:30px;padding:30px;box-shadow:0 40px 90px rgba(80,60,180,.16)}
+.sliders{display:grid;gap:18px}
+.sl{display:grid;gap:10px;cursor:pointer}
+.sl span{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:16px}
+.sl b{font-weight:700}
+.sl output{min-width:56px;text-align:center;padding:6px 12px;border-radius:999px;background:#F1EEFF;color:var(--pu2);font-weight:900;font-variant-numeric:tabular-nums}
+.sl input{-webkit-appearance:none;appearance:none;width:100%;height:10px;border-radius:99px;background:linear-gradient(to left,var(--pu) var(--p,30%),#E7E2FB var(--p,30%));direction:rtl;outline-offset:6px}
+.sl input::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;border-radius:50%;background:#fff;border:4px solid var(--pu);box-shadow:0 6px 16px rgba(109,74,255,.4);cursor:grab}
+.sl input::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#fff;border:4px solid var(--pu);box-shadow:0 6px 16px rgba(109,74,255,.4);cursor:grab}
+.res{display:grid;gap:14px;align-content:start;background:linear-gradient(150deg,#2B1B7A,#14112B);color:#fff;border-radius:24px;padding:26px;position:relative;overflow:hidden}
+.res:before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(224,24,154,.55),transparent 70%);left:-80px;top:-90px}
+.res>*{position:relative}
+.big small{display:block;font-size:15px;color:#C9C3EA;font-weight:700}
+.big b{display:block;font-size:clamp(44px,6vw,68px);font-weight:900;line-height:1.05;letter-spacing:-1.5px;font-variant-numeric:tabular-nums}
+.money b{background:linear-gradient(90deg,#00E0FF,#FF7AD9);-webkit-background-clip:text;background-clip:text;color:transparent}
+.mini{display:flex;justify-content:space-between;padding:12px 16px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font-weight:700}
+.mini b{font-variant-numeric:tabular-nums}
+.res .btn{margin-top:4px}
+.fine{margin:0;font-size:12.5px;color:#A9A3C9;line-height:1.5}
+@media(max-width:900px){.cbox{grid-template-columns:1fr;padding:18px;gap:20px;border-radius:24px}.sl span{font-size:15px}}
+/* reveal */
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+.tilt{transition:transform .25s ease-out;will-change:transform}
+/* 3D layer */
+.hero{position:relative;overflow:clip}
+.hero>.wrap{position:relative;z-index:2}
+.world{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;transition:opacity 1.2s ease}
+.world.on{opacity:1}
+.world canvas{width:100%!important;height:100%!important;display:block;-webkit-mask-image:linear-gradient(to bottom,#000 82%,transparent);mask-image:linear-gradient(to bottom,#000 82%,transparent)}
+.world.front{z-index:3}
 @media (prefers-reduced-motion:reduce){.mq{overflow-x:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -351,6 +387,7 @@ details div{padding:0 22px 20px;font-size:16px;line-height:1.7;color:var(--mut)}
 </nav>
 
 <header class="sec hero" id="top">
+  <div class="world" id="world" aria-hidden="true"></div>
   <div class="wrap">
     <div class="ht">
       <h1>העסק שלכם עובד.<br><span style="color:var(--pu2)">גם כש</span><span style="color:var(--pk)">אתם לא.</span></h1>
@@ -368,8 +405,8 @@ details div{padding:0 22px 20px;font-size:16px;line-height:1.7;color:var(--mut)}
         <a class="btn btn-wh" href="#demos">איך זה נראה בפועל?</a>
       </div>
       <div class="stats">
-        <div><b>50</b><span>משתמשים יומיים במערכת שבניתי</span></div>
-        <div><b>60 שנ׳</b><span>לדשבורד חדש, במקום ימים של עבודה</span></div>
+        <div><b data-count="50">50</b><span>משתמשים יומיים במערכת שבניתי</span></div>
+        <div><b data-count="60" data-suffix=" שנ׳">60 שנ׳</b><span>לדשבורד חדש, במקום ימים של עבודה</span></div>
         <div><b>24/7</b><span>מענה אוטומטי ללקוחות שלכם</span></div>
       </div>
     </div>
@@ -416,6 +453,28 @@ details div{padding:0 22px 20px;font-size:16px;line-height:1.7;color:var(--mut)}
         <div class="row r2"><small>מה אני בונה</small><span id="df"></span></div>
         <div class="row r3"><small>התוצאה</small><span id="dr"></span></div>
         <div class="chips" id="dc"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec calc" id="calc">
+  <div class="wrap">
+    <div class="head"><div class="eyebrow" style="color:var(--pk)">מחשבון חיסכון</div><h2 class="t">כמה זמן וכסף<br>תחסכו כל חודש?</h2><p style="margin:12px 0 0;font-size:18px;color:var(--mut)">הזיזו את המחוונים לפי העסק שלכם ותראו את התוצאה מיד.</p></div>
+    <div class="cbox">
+      <div class="sliders">
+        <label class="sl"><span><b>לידים ופניות בשבוע</b><output id="o1">20</output></span><input type="range" id="i1" min="0" max="150" step="5" value="20"></label>
+        <label class="sl"><span><b>דקות טיפול ידני בכל פנייה</b><output id="o2">6</output></span><input type="range" id="i2" min="1" max="20" step="1" value="6"></label>
+        <label class="sl"><span><b>שעות של דוחות ואקסלים בשבוע</b><output id="o3">3</output></span><input type="range" id="i3" min="0" max="20" step="1" value="3"></label>
+        <label class="sl"><span><b>תזכורות והודעות ידניות ביום</b><output id="o4">15</output></span><input type="range" id="i4" min="0" max="80" step="5" value="15"></label>
+        <label class="sl"><span><b>כמה שווה לכם שעת עבודה (₪)</b><output id="o5">120</output></span><input type="range" id="i5" min="40" max="400" step="10" value="120"></label>
+      </div>
+      <div class="res">
+        <div class="big"><small>שעות שחוזרות אליכם בחודש</small><b id="rh">0</b></div>
+        <div class="big money"><small>שווי החיסכון בחודש</small><b id="rm">₪0</b></div>
+        <div class="mini"><span>ימי עבודה בשנה</span><b id="rd">0</b></div>
+        <a class="btn btn-pu" href="#contact">בואו נהפוך את זה לאמיתי</a>
+        <p class="fine">הערכה בלבד: מניחה שאוטומציה חוסכת כ־80% מהזמן הידני, ו־4.3 שבועות בחודש.</p>
       </div>
     </div>
   </div>
@@ -584,12 +643,31 @@ const fab=document.getElementById('fab'),hb=document.querySelector('.hb');const 
   await new Promise(r=>setTimeout(r,3600));k++}}
  if(matchMedia('(prefers-reduced-motion:reduce)').matches){q.textContent=Q[0][0];d.classList.add('show');return}
  new IntersectionObserver((e,o)=>{if(e[0].isIntersecting&&!run){cyc();o.disconnect()}},{threshold:.3}).observe(d)})();
-// hero 3D tilt
-const vis=document.getElementById('vis'),f3=document.getElementById('f3d');
-if(matchMedia('(min-width:981px) and (hover:hover)').matches){
-  vis.addEventListener('mousemove',e=>{const r=vis.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;f3.style.transform=`rotateY(${-12+x*-10}deg) rotateX(${5-y*8}deg)`});
-  vis.addEventListener('mouseleave',()=>{f3.style.transform=''});
-}
+// savings calculator
+(()=>{const g=i=>document.getElementById(i);const ins=[1,2,3,4,5].map(n=>g('i'+n));
+ const fmt=n=>Math.round(n).toLocaleString('he-IL');
+ function upd(){ins.forEach((el,k)=>{g('o'+(k+1)).textContent=el.value;const p=(el.value-el.min)/(el.max-el.min)*100;el.style.setProperty('--p',p+'%')});
+  const [L,M,R,T,V]=ins.map(e=>+e.value);const wk=(L*M)/60+R+(T*6)/60;const h=wk*4.3*0.8;
+  g('rh').textContent=fmt(h);g('rm').textContent='₪'+fmt(h*V);g('rd').textContent=fmt(h*12/8)}
+ ins.forEach(e=>e.addEventListener('input',upd));upd()})();
+// reveal on scroll
+(()=>{const els=document.querySelectorAll('.head,.pc,.tabs,.panel,.pcard,.cbox,.web .box,.ab,.st,details,.cb,.logos');
+ els.forEach(e=>e.classList.add('rv'));
+ if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches){els.forEach(e=>e.classList.add('in'));return}
+ const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){const t=x.target;t.classList.add('in');io.unobserve(t);setTimeout(()=>{t.style.transitionDelay=''},1400)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+ els.forEach((e,i)=>{e.style.transitionDelay=(e.classList.contains('pc')||e.classList.contains('st')?([...e.parentNode.children].indexOf(e)*80):0)+'ms';io.observe(e)})})();
+// count up
+(()=>{const els=document.querySelectorAll('[data-count]');if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+ const io=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;io.unobserve(x.target);const el=x.target,to=+el.dataset.count,suf=el.dataset.suffix||'';const t0=performance.now();
+  (function f(t){const p=Math.min(1,(t-t0)/1400),e=1-Math.pow(1-p,3);el.textContent=Math.round(to*e)+suf;if(p<1)requestAnimationFrame(f)})(t0)}),{threshold:.6});
+ els.forEach(e=>io.observe(e))})();
+// 3D tilt on cards
+if(matchMedia('(hover:hover) and (min-width:981px)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+ document.querySelectorAll('.pc,.panel,.st,.pcard,.cbox').forEach(el=>{el.classList.add('tilt');
+  el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;const k=el.classList.contains('pc')||el.classList.contains('st')?10:4;el.style.transform=`perspective(1000px) rotateY(${x*k}deg) rotateX(${-y*k}deg) translateY(-4px)`});
+  el.addEventListener('pointerleave',()=>{el.style.transform=''})})}
+// hero 3D tilt is driven by js/world.js together with the 3D layer
 </script>
+<script type="module" src="js/world.js"></script>
 </body>
 </html>
