@@ -137,6 +137,34 @@ h1{margin:0 0 16px;font-size:clamp(40px,6vw,68px);line-height:1.02;font-weight:9
 .web li{display:flex;gap:14px;align-items:center;padding:14px 18px;border-radius:16px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font-size:17px;font-weight:700}
 .web li i{width:30px;height:30px;border-radius:9px;background:var(--cy);color:#03142A;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:900;flex:none}
 @media(max-width:900px){.web .box{grid-template-columns:1fr;padding:34px 24px}}
+/* BOOKING */
+.bk{padding:40px 0 10px}
+.bk .head{text-align:center}
+.bk .card{background:#fff;border-radius:34px;box-shadow:0 20px 50px rgba(109,74,255,.13);border:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;padding:34px 40px}
+.bk .bkvis{position:relative;aspect-ratio:600/660;border-radius:28px;background:linear-gradient(150deg,#efe9ff,#fde8f5 60%,#e3f8fd);direction:ltr}
+.bk .bkph{position:absolute;width:38%;border-radius:30px;background:#14112B;padding:5px;box-shadow:0 24px 44px rgba(60,40,160,.3)}
+.bk .bkph img{display:block;width:100%;height:auto;border-radius:26px}
+.bk .bk1{left:58%;top:16%}.bk .bk2{left:31%;top:8%;z-index:2}.bk .bk3{left:4%;top:18%}
+.bk .card>div{min-width:0}
+.bk .eb{color:var(--pu2);font-weight:800;font-size:16px}
+.bk h3{font-size:clamp(26px,3.4vw,40px);font-weight:900;line-height:1.15;margin:8px 0 12px}
+.bk h3 em{font-style:normal;background:linear-gradient(90deg,var(--pu),var(--pk));-webkit-background-clip:text;background-clip:text;color:transparent}
+.bk .ld{color:var(--mut);font-size:18px;line-height:1.6;margin:0}
+.bk ul{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.bk li{background:#f4f1ff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px;font-weight:700}
+.bk li:before{content:"✓ ";color:#0089A3;font-weight:900}
+.bk .app{margin-top:18px;border-radius:22px;padding:14px 18px;background:linear-gradient(135deg,#f0ebff,#fff0f9);border:1px solid var(--line)}
+.bk .app b{display:block;font-size:18px;font-weight:900}.bk .app span{color:var(--mut);font-size:15px}
+.bk .meta{margin-top:18px}
+.bk .meta small{display:block;color:var(--pu2);font-weight:800;font-size:14px}.bk .meta b{font-size:21px;font-weight:900}.bk .meta span{display:block;color:var(--mut2);font-size:15px}
+.bk .btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:16px}
+.bk .vb{font:900 17px/1 Heebo,sans-serif;border:1px solid var(--line);border-radius:16px;padding:16px 22px;cursor:pointer;background:var(--pu);color:#fff;box-shadow:0 6px 0 #4B30D9}
+.bk .vb+.vb{background:#fff;color:var(--ink);box-shadow:0 6px 0 #DDD6FA}
+#bkd{border:0;padding:0;background:transparent;width:min(960px,94vw);overflow:visible}
+#bkd::backdrop{background:rgba(20,17,43,.72)}
+#bkd video{display:block;width:100%;aspect-ratio:16/9;border-radius:18px;background:#000}
+#bkd button{display:block;margin:0 auto 10px 0;font:800 15px Heebo,sans-serif;border:0;border-radius:999px;padding:9px 18px;background:#fff;color:var(--ink);cursor:pointer}
+@media(max-width:900px){.bk .card{grid-template-columns:1fr;padding:18px 16px 26px;border-radius:26px;gap:20px}.bk .bkph{border-radius:20px;padding:3px}.bk .bkph img{border-radius:17px}.bk .ld{font-size:16px}.bk li{font-size:14px}.bk .btns .vb{flex:1 1 100%}}
 /* ABOUT */
 .about{padding:70px 0 30px}
 .ab{display:flex;flex-wrap:wrap;gap:44px;align-items:center}
@@ -667,6 +695,29 @@ a,button,summary,input{touch-action:manipulation}
   </div>
 </section>
 
+<section class="sec bk" id="booking">
+  <div class="wrap">
+    <div class="head"><div class="eyebrow" style="color:var(--pu2)">פרויקט לדוגמא שבניתי ללקוחה</div><h2 class="t">גם מערכת תורים מלאה לעסק קטן</h2><p style="margin:12px 0 0;font-size:18px;color:var(--mut)">אפליקציית קביעת תורים בעברית, עם צד ללקוחות וצד לבעל העסק.</p></div>
+    <div class="card">
+      <div class="bkvis">
+        <div class="bkph bk3"><img src="work/booking-admin-home.jpg" width="480" height="1039" alt="מסך הניהול של מערכת התורים" loading="lazy"></div>
+        <div class="bkph bk1"><img src="work/booking-home.jpg" width="480" height="1039" alt="מסך הבית ללקוחות" loading="lazy"></div>
+        <div class="bkph bk2"><img src="work/booking-times.jpg" width="480" height="1039" alt="בחירת שעה פנויה" loading="lazy"></div>
+      </div>
+      <div>
+        <div class="eb">מערכת תורים · לירון ממו</div>
+        <h3>הלקוחות קובעים לבד,<br><em>נותר לך רק לאשר את התור</em></h3>
+        <p class="ld">בחירת טיפול, יום ושעה ישר מהטלפון. תקבל התראה על כל בקשה, תאשר או תציע שעה חלופית, ותראה את כל היום ביומן. בלי שיחות והודעות הלוך ושוב.</p>
+        <ul><li>מותאם לנייד, בעברית</li><li>התראה לטלפון על כל בקשה</li><li>סנכרון ליומן</li><li>הודעות מוכנות לוואטסאפ</li></ul>
+        <div class="app"><b>אפשר לשמור כאפליקציה בטלפון</b><span>הוספה למסך הבית, בלי חנות אפליקציות ובלי הורדה</span></div>
+        <div class="meta"><small>לצפייה בסרטונים</small></div>
+        <div class="btns"><button type="button" class="vb" data-v="client">▶ הצד של הלקוחות</button><button type="button" class="vb" data-v="admin">▶ הצד של בעל העסק</button></div>
+      </div>
+    </div>
+  </div>
+  <dialog id="bkd" aria-label="סרטון מערכת התורים"><button type="button">✕ סגירה</button><video id="bkv" controls playsinline preload="none"></video></dialog>
+</section>
+
 <section class="sec about">
   <div class="wrap ab">
     <div class="pic" id="aboutPic"><img width="600" height="700" src="work/adir.jpg" alt="אדיר"></div>
@@ -789,8 +840,14 @@ const fab=document.getElementById('fab'),hb=document.querySelector('.hb');const 
   const [L,M,R,T,V]=ins.map(e=>+e.value);const wk=(L*M)/60+R+(T*6)/60;const h=wk*4.3*0.8;
   g('rh').textContent=fmt(h);g('rm').textContent='₪'+fmt(h*V);g('rd').textContent=fmt(h*12/8)}
  ins.forEach(e=>e.addEventListener('input',upd));upd()})();
+// booking videos
+(()=>{const d=document.getElementById('bkd'),v=document.getElementById('bkv'),hero=document.getElementById('heroV');
+ document.querySelectorAll('.bk .vb').forEach(b=>b.addEventListener('click',()=>{v.poster='v/booking-'+b.dataset.v+'.jpg';v.src='v/booking-'+b.dataset.v+'.mp4';
+  if(!hero.muted)document.getElementById('snd').click();hero.pause();d.showModal();v.play().catch(()=>{})}));
+ d.addEventListener('click',e=>{if(e.target===d||e.target.tagName==='BUTTON')d.close()});
+ d.addEventListener('close',()=>{v.pause();hero.play().catch(()=>{})})})();
 // reveal on scroll
-(()=>{const els=document.querySelectorAll('.head,.pc,.tabs,.panel,.pcard,.cbox,.web .box,.ab,.st,details,.cb,.logos');
+(()=>{const els=document.querySelectorAll('.head,.pc,.tabs,.panel,.pcard,.cbox,.web .box,.bk .card,.ab,.st,details,.cb,.logos');
  els.forEach(e=>e.classList.add('rv'));
  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches){els.forEach(e=>e.classList.add('in'));return}
  const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){const t=x.target;t.classList.add('in');io.unobserve(t);setTimeout(()=>{t.style.transitionDelay=''},1400)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
